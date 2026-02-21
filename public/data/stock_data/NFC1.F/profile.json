@@ -1,0 +1,120 @@
+{
+  "symbol": "NFC1.F",
+  "scraped_at": "2026-01-30T22:37:08.726646",
+  "company_profile": {
+    "address": "121 Albright Way Los Gatos, CA 95032 United States",
+    "phone": "(408) 540-3700",
+    "website": "https://www.netflix.com/",
+    "sector": "Communication Services",
+    "industry": "Entertainment",
+    "full_time_employees": 16000.0,
+    "full_time_employees_display": "16,000"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Wilmot Reed Hastings Jr.",
+      "title": "Co-Founder & Chairman",
+      "pay": 419330.0,
+      "pay_display": "419.33k",
+      "exercised": 172020000.0,
+      "exercised_display": "172.02M",
+      "year_born": 1960
+    },
+    {
+      "name": "Mr. Theodore A. Sarandos",
+      "title": "Co-CEO, President & Director",
+      "pay": 14160000.0,
+      "pay_display": "14.16M",
+      "exercised": 27310000.0,
+      "exercised_display": "27.31M",
+      "year_born": 1965
+    },
+    {
+      "name": "Mr. Gregory K. Peters",
+      "title": "Co-CEO, President & Director",
+      "pay": 13040000.0,
+      "pay_display": "13.04M",
+      "exercised": 22190000.0,
+      "exercised_display": "22.19M",
+      "year_born": 1971
+    },
+    {
+      "name": "Mr. Spencer Adam Neumann",
+      "title": "Chief Financial Officer",
+      "pay": 6390000.0,
+      "pay_display": "6.39M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1970
+    },
+    {
+      "name": "Mr. David Hyman J.D.",
+      "title": "Chief Legal Officer & Secretary",
+      "pay": 6280000.0,
+      "pay_display": "6.28M",
+      "exercised": 32390000.0,
+      "exercised_display": "32.39M",
+      "year_born": 1966
+    },
+    {
+      "name": "Mr. Jeffrey William Karbowski",
+      "title": "Chief Accounting Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1979
+    },
+    {
+      "name": "Ms. Elizabeth Stone",
+      "title": "Chief Technology Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Spencer Wang",
+      "title": "Vice President of Finance, Corporate Development & Investor Relations",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Dani Dudeck",
+      "title": "Chief Communications Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Marian Lee",
+      "title": "Chief Marketing Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1980
+    }
+  ],
+  "description": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+  "corporate_governance": {
+    "quality_score": null,
+    "pillar_scores": null
+  },
+  "upcoming_events": [],
+  "recent_events": [],
+  "summary": {
+    "total_executives": 10,
+    "has_description": true,
+    "description_length": 468,
+    "has_governance_scores": false,
+    "total_upcoming_events": 0,
+    "total_recent_events": 0
+  }
+}

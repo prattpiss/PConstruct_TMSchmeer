@@ -1,0 +1,381 @@
+{
+  "symbol": "XONA.F",
+  "timestamp": "2026-01-30T22:16:02.027848",
+  "url": "https://finance.yahoo.com/quote/XONA.F/key-statistics/",
+  "sections": {
+    "valuation_timeseries": {
+      "name": "Valuation Measures Timeseries",
+      "category": "timeseries",
+      "field_count": 9,
+      "data": {
+        "market_cap": {
+          "label": "Market Cap",
+          "timeseries": {
+            "current": "494.76B",
+            "9_30_2025": "405.33B",
+            "6_30_2025": "391.92B",
+            "3_31_2025": "473.56B",
+            "12_31_2024": "450.01B",
+            "9_30_2024": "461.27B"
+          }
+        },
+        "enterprise_value": {
+          "label": "Enterprise Value",
+          "timeseries": {
+            "current": "518.33B",
+            "9_30_2025": "426.33B",
+            "6_30_2025": "409.42B",
+            "3_31_2025": "490.82B",
+            "12_31_2024": "465.02B",
+            "9_30_2024": "476.25B"
+          }
+        },
+        "trailing_p_e": {
+          "label": "Trailing P/E",
+          "timeseries": {
+            "current": "20.48",
+            "9_30_2025": "--",
+            "6_30_2025": "14.32",
+            "3_31_2025": "15.22",
+            "12_31_2024": "13.30",
+            "9_30_2024": "13.80"
+          }
+        },
+        "forward_p_e": {
+          "label": "Forward P/E",
+          "timeseries": {
+            "current": "19.53",
+            "9_30_2025": "--",
+            "6_30_2025": "16.84",
+            "3_31_2025": "14.95",
+            "12_31_2024": "12.05",
+            "9_30_2024": "12.53"
+          }
+        },
+        "peg_ratio_5yr_expected": {
+          "label": "PEG Ratio (5yr expected)",
+          "timeseries": {
+            "current": "3.36",
+            "9_30_2025": "--",
+            "6_30_2025": "5.61",
+            "3_31_2025": "4.98",
+            "12_31_2024": "5.45",
+            "9_30_2024": "5.67"
+          }
+        },
+        "price_sales": {
+          "label": "Price/Sales",
+          "timeseries": {
+            "current": "1.89",
+            "9_30_2025": "--",
+            "6_30_2025": "1.39",
+            "3_31_2025": "1.51",
+            "12_31_2024": "1.32",
+            "9_30_2024": "1.39"
+          }
+        },
+        "price_book": {
+          "label": "Price/Book",
+          "timeseries": {
+            "current": "2.28",
+            "9_30_2025": "1.81",
+            "6_30_2025": "1.75",
+            "3_31_2025": "1.95",
+            "12_31_2024": "1.73",
+            "9_30_2024": "1.89"
+          }
+        },
+        "enterprise_value_revenue": {
+          "label": "Enterprise Value/Revenue",
+          "timeseries": {
+            "current": "1.91",
+            "9_30_2025": "1.52",
+            "6_30_2025": "1.41",
+            "3_31_2025": "1.57",
+            "12_31_2024": "1.41",
+            "9_30_2024": "1.56"
+          }
+        },
+        "enterprise_value_ebitda": {
+          "label": "Enterprise Value/EBITDA",
+          "timeseries": {
+            "current": "9.04",
+            "9_30_2025": "7.08",
+            "6_30_2025": "6.54",
+            "3_31_2025": "7.25",
+            "12_31_2024": "6.38",
+            "9_30_2024": "7.18"
+          }
+        }
+      }
+    },
+    "fiscal_year": {
+      "name": "Fiscal Year",
+      "category": "metadata",
+      "field_count": 2,
+      "data": {
+        "fiscal_year_ends": {
+          "label": "Fiscal Year Ends",
+          "value": "12/31/2024"
+        },
+        "most_recent_quarter_mrq": {
+          "label": "Most Recent Quarter (mrq)",
+          "value": "9/30/2025"
+        }
+      }
+    },
+    "stock_price_history": {
+      "name": "Stock Price History",
+      "category": "trading_info",
+      "field_count": 7,
+      "data": {
+        "beta_5y_monthly": {
+          "label": "Beta (5Y Monthly)",
+          "value": "0.37"
+        },
+        "2_week_change_3": {
+          "label": "52 Week Change 3",
+          "value": "14.01%"
+        },
+        "s&p_500_52_week_change_3": {
+          "label": "S&P 500 52-Week Change 3",
+          "value": "15.37%"
+        },
+        "2_week_high_3": {
+          "label": "52 Week High 3",
+          "value": "118.20"
+        },
+        "2_week_low_3": {
+          "label": "52 Week Low 3",
+          "value": "87.73"
+        },
+        "0_day_moving_average_3": {
+          "label": "50-Day Moving Average 3",
+          "value": "104.52"
+        },
+        "00_day_moving_average_3": {
+          "label": "200-Day Moving Average 3",
+          "value": "97.94"
+        }
+      }
+    },
+    "share_statistics": {
+      "name": "Share Statistics",
+      "category": "trading_info",
+      "field_count": 12,
+      "data": {
+        "avg_vol_3_month_3": {
+          "label": "Avg Vol (3 month) 3",
+          "value": "1.22k"
+        },
+        "avg_vol_10_day_3": {
+          "label": "Avg Vol (10 day) 3",
+          "value": "1.82k"
+        },
+        "shares_outstanding_5": {
+          "label": "Shares Outstanding 5",
+          "value": "4.22B"
+        },
+        "implied_shares_outstanding_6": {
+          "label": "Implied Shares Outstanding 6",
+          "value": "4.27B"
+        },
+        "float_8": {
+          "label": "Float 8",
+          "value": "4.21B"
+        },
+        "%_held_by_insiders_1": {
+          "label": "% Held by Insiders 1",
+          "value": "0.09%"
+        },
+        "%_held_by_institutions_1": {
+          "label": "% Held by Institutions 1",
+          "value": "66.46%"
+        },
+        "shares_short_4": {
+          "label": "Shares Short 4",
+          "value": "--"
+        },
+        "short_ratio_4": {
+          "label": "Short Ratio 4",
+          "value": "--"
+        },
+        "short_%_of_float_4": {
+          "label": "Short % of Float 4",
+          "value": "--"
+        },
+        "short_%_of_shares_outstanding_4": {
+          "label": "Short % of Shares Outstanding 4",
+          "value": "--"
+        },
+        "shares_short_prior_month__4": {
+          "label": "Shares Short (prior month ) 4",
+          "value": "--"
+        }
+      }
+    },
+    "dividends_splits": {
+      "name": "Dividends & Splits",
+      "category": "trading_info",
+      "field_count": 10,
+      "data": {
+        "forward_annual_dividend_rate_4": {
+          "label": "Forward Annual Dividend Rate 4",
+          "value": "3.54"
+        },
+        "forward_annual_dividend_yield_4": {
+          "label": "Forward Annual Dividend Yield 4",
+          "value": "3.01%"
+        },
+        "trailing_annual_dividend_rate_3": {
+          "label": "Trailing Annual Dividend Rate 3",
+          "value": "3.96"
+        },
+        "trailing_annual_dividend_yield_3": {
+          "label": "Trailing Annual Dividend Yield 3",
+          "value": "3.37%"
+        },
+        "_year_average_dividend_yield_4": {
+          "label": "5 Year Average Dividend Yield 4",
+          "value": "4.00"
+        },
+        "payout_ratio_4": {
+          "label": "Payout Ratio 4",
+          "value": "57.56%"
+        },
+        "dividend_date_3": {
+          "label": "Dividend Date 3",
+          "value": "--"
+        },
+        "ex_dividend_date_4": {
+          "label": "Ex-Dividend Date 4",
+          "value": "11/14/2025"
+        },
+        "last_split_factor_2": {
+          "label": "Last Split Factor 2",
+          "value": "--"
+        },
+        "last_split_date_3": {
+          "label": "Last Split Date 3",
+          "value": "--"
+        }
+      }
+    },
+    "profitability": {
+      "name": "Profitability",
+      "category": "financial",
+      "field_count": 2,
+      "data": {
+        "profit_margin": {
+          "label": "Profit Margin",
+          "value": "9.18%"
+        },
+        "operating_margin_ttm": {
+          "label": "Operating Margin (ttm)",
+          "value": "11.06%"
+        }
+      }
+    },
+    "management_effectiveness": {
+      "name": "Management Effectiveness",
+      "category": "financial",
+      "field_count": 2,
+      "data": {
+        "return_on_assets_ttm": {
+          "label": "Return on Assets (ttm)",
+          "value": "5.11%"
+        },
+        "return_on_equity_ttm": {
+          "label": "Return on Equity (ttm)",
+          "value": "11.42%"
+        }
+      }
+    },
+    "income_statement": {
+      "name": "Income Statement",
+      "category": "financial",
+      "field_count": 8,
+      "data": {
+        "revenue_ttm": {
+          "label": "Revenue (ttm)",
+          "value": "326.24B"
+        },
+        "revenue_per_share_ttm": {
+          "label": "Revenue Per Share (ttm)",
+          "value": "75.02"
+        },
+        "quarterly_revenue_growth_yoy": {
+          "label": "Quarterly Revenue Growth (yoy)",
+          "value": "-5.10%"
+        },
+        "gross_profit_ttm": {
+          "label": "Gross Profit (ttm)",
+          "value": "101.86B"
+        },
+        "ebitda": {
+          "label": "EBITDA",
+          "value": "61.69B"
+        },
+        "net_income_avi_to_common_ttm": {
+          "label": "Net Income Avi to Common (ttm)",
+          "value": "29.95B"
+        },
+        "diluted_eps_ttm": {
+          "label": "Diluted EPS (ttm)",
+          "value": "5.74"
+        },
+        "quarterly_earnings_growth_yoy": {
+          "label": "Quarterly Earnings Growth (yoy)",
+          "value": "-12.30%"
+        }
+      }
+    },
+    "balance_sheet": {
+      "name": "Balance Sheet",
+      "category": "financial",
+      "field_count": 6,
+      "data": {
+        "total_cash_mrq": {
+          "label": "Total Cash (mrq)",
+          "value": "13.81B"
+        },
+        "total_cash_per_share_mrq": {
+          "label": "Total Cash Per Share (mrq)",
+          "value": "3.28"
+        },
+        "total_debt_mrq": {
+          "label": "Total Debt (mrq)",
+          "value": "42.04B"
+        },
+        "total_debt_equity_mrq": {
+          "label": "Total Debt/Equity (mrq)",
+          "value": "15.67%"
+        },
+        "current_ratio_mrq": {
+          "label": "Current Ratio (mrq)",
+          "value": "1.14"
+        },
+        "book_value_per_share_mrq": {
+          "label": "Book Value Per Share (mrq)",
+          "value": "51.59"
+        }
+      }
+    },
+    "cash_flow_statement": {
+      "name": "Cash Flow Statement",
+      "category": "financial",
+      "field_count": 2,
+      "data": {
+        "operating_cash_flow_ttm": {
+          "label": "Operating Cash Flow (ttm)",
+          "value": "51.52B"
+        },
+        "levered_free_cash_flow_ttm": {
+          "label": "Levered Free Cash Flow (ttm)",
+          "value": "17.29B"
+        }
+      }
+    }
+  },
+  "errors": []
+}

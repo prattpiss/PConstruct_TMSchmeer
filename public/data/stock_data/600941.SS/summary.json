@@ -1,0 +1,97 @@
+{
+  "symbol": "600941.SS",
+  "timestamp": "2026-01-30T23:03:27.315078",
+  "url": "https://finance.yahoo.com/quote/600941.SS/",
+  "sections": {
+    "quote_statistics": {
+      "name": "Quote Statistics",
+      "field_count": 0,
+      "data": {}
+    },
+    "valuation_measures": {
+      "name": "Valuation Measures",
+      "field_count": 9,
+      "data": {
+        "market_cap": {
+          "label": "Market Cap",
+          "value": "1.58T"
+        },
+        "enterprise_value": {
+          "label": "Enterprise Value",
+          "value": "1.37T"
+        },
+        "trailing_p/e": {
+          "label": "Trailing P/E",
+          "value": "14.78"
+        },
+        "forward_p/e": {
+          "label": "Forward P/E",
+          "value": "14.14"
+        },
+        "peg_ratio_5yr_expected": {
+          "label": "PEG Ratio (5yr expected)",
+          "value": "5.94"
+        },
+        "price/sales_ttm": {
+          "label": "Price/Sales (ttm)",
+          "value": "2.02"
+        },
+        "price/book_mrq": {
+          "label": "Price/Book (mrq)",
+          "value": "1.50"
+        },
+        "enterprise_value/revenue": {
+          "label": "Enterprise Value/Revenue",
+          "value": "1.32"
+        },
+        "enterprise_value/ebitda": {
+          "label": "Enterprise Value/EBITDA",
+          "value": "3.65"
+        }
+      }
+    },
+    "financial_highlights": {
+      "name": "Financial Highlights",
+      "field_count": 9,
+      "data": {
+        "profit_margin": {
+          "label": "Profit Margin",
+          "value": "13.68%"
+        },
+        "return_on_assets_ttm": {
+          "label": "Return on Assets (ttm)",
+          "value": "4.54%"
+        },
+        "return_on_equity_ttm": {
+          "label": "Return on Equity (ttm)",
+          "value": "10.46%"
+        },
+        "revenue_ttm": {
+          "label": "Revenue (ttm)",
+          "value": "1.04T"
+        },
+        "net_income_avi_to_common_ttm": {
+          "label": "Net Income Avi to Common (ttm)",
+          "value": "142.85B"
+        },
+        "diluted_eps_ttm": {
+          "label": "Diluted EPS (ttm)",
+          "value": "6.56"
+        },
+        "total_cash_mrq": {
+          "label": "Total Cash (mrq)",
+          "value": "311.51B"
+        },
+        "total_debt/equity_mrq": {
+          "label": "Total Debt/Equity (mrq)",
+          "value": "7.05%"
+        },
+        "levered_free_cash_flow_ttm": {
+          "label": "Levered Free Cash Flow (ttm)",
+          "value": "148B"
+        }
+      }
+    }
+  },
+  "errors": []
+}

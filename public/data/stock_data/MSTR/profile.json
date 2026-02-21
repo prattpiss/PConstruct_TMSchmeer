@@ -1,0 +1,182 @@
+{
+  "symbol": "MSTR",
+  "scraped_at": "2026-01-28T04:36:45.191579",
+  "company_profile": {
+    "address": "1850 Towers Crescent Plaza Tysons Corner, VA 22182 United States",
+    "phone": "703 848 8600",
+    "website": "https://www.strategy.com/",
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "full_time_employees": 1546.0,
+    "full_time_employees_display": "1,546"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Michael J. Saylor",
+      "title": "Executive Chairman",
+      "pay": 791910.0,
+      "pay_display": "791.91k",
+      "exercised": 363500000.0,
+      "exercised_display": "363.5M",
+      "year_born": 1965
+    },
+    {
+      "name": "Mr. Phong Q. Le",
+      "title": "President, CEO & Director",
+      "pay": 2350000.0,
+      "pay_display": "2.35M",
+      "exercised": 30170000.0,
+      "exercised_display": "30.17M",
+      "year_born": 1977
+    },
+    {
+      "name": "Mr. Andrew Kang",
+      "title": "Executive VP & CFO",
+      "pay": 1300000.0,
+      "pay_display": "1.3M",
+      "exercised": 2520000.0,
+      "exercised_display": "2.52M",
+      "year_born": 1976
+    },
+    {
+      "name": "Mr. Reza Virasteh",
+      "title": "Executive Vice President of Operations",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Jeanine J. Montgomery",
+      "title": "Senior VP & Chief Accounting Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1962
+    },
+    {
+      "name": "Ms. Ponna Arumugam",
+      "title": "Executive VP & CTO",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Thomas C. Chow Esq.",
+      "title": "Executive VP, General Counsel & Corporate Secretary",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1979
+    },
+    {
+      "name": "Ms. Joty Paparello",
+      "title": "Executive VP & Chief Human Resource Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Saurabh Abhyankar",
+      "title": "Executive VP & Chief Product Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Jeremy Price",
+      "title": "Senior Vice President of Financial Planning & Analysis",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    }
+  ],
+  "description": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. The company offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. It also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making; and Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
+  "corporate_governance": {
+    "quality_score": 10,
+    "pillar_scores": {
+      "audit": 10,
+      "board": 10,
+      "shareholder_rights": 10,
+      "compensation": 6
+    }
+  },
+  "upcoming_events": [
+    {
+      "date": "February 5, 2026 at 10:00 PM GMT+1",
+      "title": "Strategy Inc Earnings Date",
+      "filing_link": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "January 26, 2026 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-26-021726_1050446"
+    },
+    {
+      "date": "January 20, 2026 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-26-016002_1050446"
+    },
+    {
+      "date": "January 12, 2026 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-26-009811_1050446"
+    },
+    {
+      "date": "January 5, 2026 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-26-001550_1050446"
+    },
+    {
+      "date": "January 2, 2026 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-26-000264_1050446"
+    },
+    {
+      "date": "December 29, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-25-332296_1050446"
+    },
+    {
+      "date": "December 22, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-25-327598_1050446"
+    },
+    {
+      "date": "December 15, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-25-318468_1050446"
+    },
+    {
+      "date": "December 8, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-25-310607_1050446"
+    },
+    {
+      "date": "December 1, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/MSTR/0001193125-25-303157_1050446"
+    }
+  ],
+  "summary": {
+    "total_executives": 10,
+    "has_description": true,
+    "description_length": 928,
+    "has_governance_scores": true,
+    "total_upcoming_events": 1,
+    "total_recent_events": 10
+  }
+}

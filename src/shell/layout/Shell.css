@@ -1,0 +1,43 @@
+/* Shell grid layout */
+
+.shell {
+  display: grid;
+  grid-template-areas:
+    'ticker  ticker'
+    'topbar  topbar'
+    'sidebar main'
+    'status  status';
+  grid-template-rows: 46px var(--panel-header-height) 1fr 24px;
+  grid-template-columns: auto 1fr;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--color-bg-app);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+}
+
+/* ── Ticker tape hidden ────────────────────────────────── */
+.shell[data-ticker='hidden'] {
+  grid-template-areas:
+    'topbar  topbar'
+    'sidebar main'
+    'status  status';
+  grid-template-rows: var(--panel-header-height) 1fr 24px;
+}
+
+/* ── Sidebar width toggle ──────────────────────────────── */
+.shell[data-sidebar='expanded'] {
+  grid-template-columns: 220px 1fr;
+}
+.shell[data-sidebar='collapsed'] {
+  grid-template-columns: 48px 1fr;
+}
+
+/* ── Grid area assignments ─────────────────────────────── */
+.topbar    { grid-area: topbar; }
+.sidebar   { grid-area: sidebar; }
+.main      { grid-area: main; }
+.statusbar { grid-area: status; }

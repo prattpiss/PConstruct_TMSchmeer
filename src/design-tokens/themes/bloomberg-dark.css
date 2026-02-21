@@ -1,0 +1,74 @@
+/* ============================================================
+   THEME: BLOOMBERG DARK (Default)
+   ============================================================
+   High-contrast, high-density, institutional look.
+   Dark background, bright data, muted chrome.
+   ============================================================ */
+
+[data-theme='bloomberg-dark'],
+:root {
+  /* ── Surface Colors ─────────────────────────────────────── */
+  --color-bg-app:       #0a0e17;
+  --color-bg-surface:   #111827;
+  --color-bg-panel:     #151c2c;
+  --color-bg-elevated:  #1c2537;
+  --color-bg-hover:     #1f2a3f;
+  --color-bg-active:    #263045;
+  --color-bg-input:     #0d1220;
+
+  /* ── Border Colors ──────────────────────────────────────── */
+  --color-border:        #1e293b;
+  --color-border-subtle: #162032;
+  --color-border-strong: #334155;
+  --color-border-focus:  #3b82f6;
+
+  /* ── Text Colors ────────────────────────────────────────── */
+  --color-text-primary:   #e2e8f0;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted:     #64748b;
+  --color-text-inverse:   #0a0e17;
+
+  /* ── Semantic: Data ─────────────────────────────────────── */
+  --color-positive:     #22c55e;
+  --color-positive-dim: #166534;
+  --color-negative:     #ef4444;
+  --color-negative-dim: #7f1d1d;
+  --color-neutral:      #94a3b8;
+  --color-warning:      #f59e0b;
+  --color-warning-dim:  #78350f;
+  --color-info:         #3b82f6;
+  --color-info-dim:     #1e3a5f;
+
+  /* ── Semantic: Significance ─────────────────────────────── */
+  --color-sig-high:     #22c55e;   /* p < 0.01 */
+  --color-sig-medium:   #f59e0b;   /* p < 0.05 */
+  --color-sig-low:      #ef4444;   /* p >= 0.05 */
+
+  /* ── Semantic: Risk ─────────────────────────────────────── */
+  --color-risk-low:     #22c55e;
+  --color-risk-medium:  #f59e0b;
+  --color-risk-high:    #ef4444;
+  --color-risk-extreme: #dc2626;
+
+  /* ── Interactive ────────────────────────────────────────── */
+  --color-accent:         #3b82f6;
+  --color-accent-hover:   #2563eb;
+  --color-accent-active:  #1d4ed8;
+  --color-cta:            #f97316;
+  --color-cta-hover:      #ea580c;
+
+  /* ── Chart Palette (sequential, divergent) ──────────────── */
+  --color-chart-1: #3b82f6;
+  --color-chart-2: #22c55e;
+  --color-chart-3: #f59e0b;
+  --color-chart-4: #ef4444;
+  --color-chart-5: #a855f7;
+  --color-chart-6: #06b6d4;
+  --color-chart-7: #ec4899;
+  --color-chart-8: #84cc16;
+
+  /* ── Scrollbar ──────────────────────────────────────────── */
+  --color-scrollbar-thumb:       #334155;
+  --color-scrollbar-thumb-hover: #475569;
+  --color-scrollbar-track:       transparent;
+}

@@ -1,0 +1,72 @@
+/* ============================================================
+   THEME: LIGHT (Alternative)
+   ============================================================
+   Clean, high-contrast light theme.
+   ============================================================ */
+
+[data-theme='light'] {
+  /* ── Surface Colors ─────────────────────────────────────── */
+  --color-bg-app:       #f8fafc;
+  --color-bg-surface:   #ffffff;
+  --color-bg-panel:     #ffffff;
+  --color-bg-elevated:  #f1f5f9;
+  --color-bg-hover:     #e2e8f0;
+  --color-bg-active:    #cbd5e1;
+  --color-bg-input:     #ffffff;
+
+  /* ── Border Colors ──────────────────────────────────────── */
+  --color-border:        #e2e8f0;
+  --color-border-subtle: #f1f5f9;
+  --color-border-strong: #94a3b8;
+  --color-border-focus:  #3b82f6;
+
+  /* ── Text Colors ────────────────────────────────────────── */
+  --color-text-primary:   #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted:     #94a3b8;
+  --color-text-inverse:   #f8fafc;
+
+  /* ── Semantic: Data ─────────────────────────────────────── */
+  --color-positive:     #16a34a;
+  --color-positive-dim: #dcfce7;
+  --color-negative:     #dc2626;
+  --color-negative-dim: #fee2e2;
+  --color-neutral:      #64748b;
+  --color-warning:      #d97706;
+  --color-warning-dim:  #fef3c7;
+  --color-info:         #2563eb;
+  --color-info-dim:     #dbeafe;
+
+  /* ── Semantic: Significance ─────────────────────────────── */
+  --color-sig-high:     #16a34a;
+  --color-sig-medium:   #d97706;
+  --color-sig-low:      #dc2626;
+
+  /* ── Semantic: Risk ─────────────────────────────────────── */
+  --color-risk-low:     #16a34a;
+  --color-risk-medium:  #d97706;
+  --color-risk-high:    #dc2626;
+  --color-risk-extreme: #991b1b;
+
+  /* ── Interactive ────────────────────────────────────────── */
+  --color-accent:         #2563eb;
+  --color-accent-hover:   #1d4ed8;
+  --color-accent-active:  #1e40af;
+  --color-cta:            #ea580c;
+  --color-cta-hover:      #c2410c;
+
+  /* ── Chart Palette ──────────────────────────────────────── */
+  --color-chart-1: #2563eb;
+  --color-chart-2: #16a34a;
+  --color-chart-3: #d97706;
+  --color-chart-4: #dc2626;
+  --color-chart-5: #9333ea;
+  --color-chart-6: #0891b2;
+  --color-chart-7: #db2777;
+  --color-chart-8: #65a30d;
+
+  /* ── Scrollbar ──────────────────────────────────────────── */
+  --color-scrollbar-thumb:       #cbd5e1;
+  --color-scrollbar-thumb-hover: #94a3b8;
+  --color-scrollbar-track:       transparent;
+}

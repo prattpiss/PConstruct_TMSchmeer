@@ -1,0 +1,101 @@
+Variante	Verhalten	Wann sinnvoll
+A: Fixed Viewport	Panels füllen genau den Screen, kein Scrollen	Trader-View: alles auf einen Blick
+B: Scrollable Page	Panels haben ihre natürliche Höhe, Seite scrollt	Research-View: lange Ergebnisse, viele Charts
+C: Hybrid	Manche Panels fixiert, manche wachsen	Flexibelste Lösung, aber komplexer
+
+
+
+Modus	Beschreibung	Implementierungsaufwand
+Static	Feste Größen, Grid bestimmt alles	✅ Haben wir jetzt
+Resizable	User zieht Panel-Ränder, min/max-Grenzen	Mittel — braucht Resize-Handles + Event-Logik
+Collapsible	Panel klappt auf Header-Höhe zusammen	Leicht — CSS-Transition + boolean State
+Maximizable	Panel füllt den gesamten MainContent	Leicht — ein Panel wird position: absolute + fullsize
+Detachable	Panel wird zum eigenen Fenster (Multi-Monitor)	Schwer — braucht window.open + State-Sync
+Drag & Dock	Panels per Drag an andere Positionen docken	Schwer — braucht eine Docking-Library oder viel Custom-Code
+Tab-Grouping	Mehrere Panels teilen sich einen Platz, Tabs zum Wechseln	Mittel — Tab-Leiste im Panel-Header
+
+
+
+(Bearbeitung von Datensätzen soll auch möglich sein und die Portfoliorelated beziehungen, die charts dazu, und die aktualisierungsfunktionen, der daten also scraping funktionen die genau die scraper verwenden die auch die basisdaten erzeugen)
+
+
+
+Okay also ich hätte gerne links von dem data catalog in dem jetzt die stock_data angezeigt wird noch ein panel indem die hochgeladenen ordner (wie stock_data) sichtbar sind und auf die man dann draufclicken kann. In diesem fall wäre stock_data ausgewählt und diese spezielle anzeige dadurch aktiviert (diese ist bei default aktiv) aber man soll auch noch weitere datensätze hochladen können, über die genaue anzeige der daten machen wir uns wann anders gedanken aber mach erstmal das bitte.
+
+Außerdem hätte ich gerne noch ein panel indem man statistiken über den datensatz selbst und über die datenqualität sehen kann. 
+
+Mache aber erstmal nur die zwei dummies dafür. Die Logik machen wir danach.
+
+berechnungen und KI-Programmierung von Berechnungen im chat
+
+
+
+was ist mit schätzern und bestimmten verteilungen bzw test auf bestimmte verteilungen eigentlich ? Und was ist mit modellieren von forecasts, simulationen und solchen geschichten basieren auf komplexen analysen oder 
+
+
+
+
+Außerdem fänd ich es ganz gut wenn in den ergebnissen in den infofeldern zu allem auch die formeln drin sind. Z.B. ist in einer analyse der deskriptiven die kurtosis zwar erklärt aber es wäre auch cool wenn auch noch die formel dabei ständ. Plus es wäre gut wenn zu den ganzen Economics funktionen auch noch erklärungen und eventuell auch vorschläge für die parameterbestimmung enthalten wären!
+
+Und ich fänd es ganz gut, wenn der datensatz der z.B. im code "df = pd.read_csv("10 datasets (date-align-fill).csv")" heisst, auch exportierbar und speicherbar wäre. Dazu soll man dann direkt in ein Resultsverzeichnis mit datum und guter wiedererkennbarer bezeichnung die vorgeschlagen wird gepackt werden können. Solche Daten sollen natürlich auch dann in Fin-Data unter einem neuen results reiter (unter den api.connectoren , die sind da noch bisschen wichtiger) und im charting natürlich auch unter einem weiteren tab einsehbar sein. Und man soll auch für die analzy sektion also alle tools einen exoand oder collapse all button haben.
+
+
+Können wir jetzt noch eine Tool sektion machen in der man so ökönomische berechnungen machen kann ? also z.B. Lorenz-kurve , gini-koeffizienten, neoklassische modelle, ich weiß nicht was alles mach mal so viele vorschläge wie möglich, das wäre sehr cool. Und innerhalb des ausklappbereiches soll das ganze auch in mikro, makro geteilt sein und darin wiederum in behavioural, .... etc. eben die ganzen Unterebenen die hier eventuell relevant sein können um ökönomische oder finanztheoretische oder portfoliotheoretische zusammenhänge zu berechnen. Und die Tools sollen dann aber so sein, dass man diese einfach bedienen kann, also dass man auch für spezifische parameter dann variablen in den feldern dazu eintragen kann. Wir haben ja z.B. bei Korrelationsanalysen die auswahl der methoden spearman, etc. hier soll man z.B. für die risikoneigung, CARA, DARA, IARA, und so weiter angeben können und dann auch die parameter davon angeben oder berechnen können (berechnung ist noch offen das ist komplexer und noch nicht durchdacht, erstmal nur angeben können), oder das man z.B. Zinsdaten in ein solches feld eintragen soll und dann in diesem feld aus den datensätzen dann eben  die entsprechenden daten auswählen kann. Bitte mache einen Vorschlag für eine umfassende struktur solcher tools!
+
+
+
+
+
+------------------------------------------------------------------------------------
+
+
+
+Außerdem fänd ich es ganz gut wenn in den ergebnissen in den infofeldern zu allem auch die formeln drin sind. Z.B. ist in einer analyse der deskriptiven die kurtosis zwar erklärt aber es wäre auch cool wenn auch noch die formel dabei ständ.
+Und ich fänd es ganz gut, wenn der datensatz der z.B. im code "df = pd.read_csv("10 datasets (date-align-fill).csv")" heisst, auch exportierbar und speicherbar wäre. Dazu soll man dann direkt in ein Resultsverzeichnis mit datum und guter wiedererkennbarer bezeichnung die vorgeschlagen wird gepackt werden können. Solche Daten sollen natürlich auch dann in Fin-Data unter einem neuen results reiter (unter den api.connectoren , die sind da noch bisschen wichtiger) und im charting natürlich auch unter einem weiteren tab einsehbar sein. Und man soll auch für die analzy sektion also alle tools einen exoand oder collapse all button haben.
+
+NNN
+Oft ist es auch so, dass die deutschen infos viel weniger umfangreich sind, also z.B. ganze sektionen fehlen!
+
+
+-----------------------------------------------------------------------
+
+Also wenn ich daten importiere im data editor, kann ich dann alle möglichen datentypen und formate importieren und kann ich dann von diesen Daten einzelne spalten als Variablen detektieren und in den selekted variables bereich tun, oder kann ich damit quick descriptives machen oder einsehen ? Ich würde generell gerne mehr mit den datentabellen machen können.
+
+----------------------------------------------------------------------
+
+Können wir noch ein kleines plotting für diese daten einbauen , also einen bereich in dem man mit den daten plots erstellen kann ???
+
+----------------------------------------------------------------------
+
+Können wir auch noch einen Bereich einbauen Investmentplanung mit economics, analysis und porfolioeinbindung
+
+----------------------------------------------------------------------
+
+Kovarianz oder andere dinge die einschränkungen haben mit warnung Auswertungsstatistiken
+Bsp.:" • Die Größe hängt von den Einheiten ab — nicht direkt vergleichbar über Variablenpaare mit unterschiedlichen Skalen."
+Hier könnte man einen Hinweis oder sogar eine automatische prüfung und warnung 
+
+----------------------------------------------------------------------
+
+Profile:
+aktives portfoliotracking
+sessiontracking (Sidebar wird dann auch endlich genutzt)
+passwörter, eigenes Overview über analysen, portfolios, daten, laufendes portfolio, rebalancing...
+
+--------------------------------------------------------------------
+
+Zur KI-Agent Frage:
+
+Ja, ihr habt bereits Zustand-Stores (useUIStore mit activeView, selectedDatasetIds, sidebarCollapsed; useThemeStore; plus die Dataset/Analysis-Stores) die als Kontext dienen koennten. Ein ausklappbares Chat-Panel (z.B. rechts) koennte diese Stores lesen und dem Modell als System-Context mitgeben. Kostenlose Optionen:
+
+Ollama (lokal, voellig kostenlos) -- laeuft auf localhost, kein API-Key noetig, Modelle wie Llama 3, Mistral, Phi
+Hugging Face Inference API -- kostenloser Tier fuer viele Open-Source-Modelle (rate-limited)
+OpenRouter -- Gratismodelle verfuegbar (z.B. Mistral 7B, Llama)
+Cloudflare Workers AI -- Free Tier mit mehreren Modellen
+Technisch waere das ein fetch() an einen Endpunkt, kein SDK noetig. Das ist definitiv ausbaubar, sobald ihr wollt.
+
+--------------------------------------------------------------------
+
+Economics Tools in anderen Tabs nutzen: Ja, das ist einfach. Die Engines sind reine TypeScript-Funktionen ohne React-Abhaengigkeit. Du kannst runEconTool(toolId, params, data) von ueberall importieren und <EconomicsPanel result={...} /> in jedem beliebigen Tab rendern. Die Architektur ist bewusst so getrennt (Presentation/Logic/Data), dass die Wiederverwendung trivial ist.
+
+Screenshot-Button im Panel: Ja, das ist machbar. Man kann im <Panel>-Header einen Button einfuegen, der per html2canvas oder der nativen Element.toBlob() API den Panel-Inhalt als PNG/JPEG exportiert. Da alle Widgets bereits <Panel> als Container nutzen, waere das ein einziger Eingriff im Panel-Component und gilt automatisch fuer alle Panels.

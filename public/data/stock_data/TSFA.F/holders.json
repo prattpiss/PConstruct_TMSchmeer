@@ -1,0 +1,283 @@
+{
+  "symbol": "TSFA.F",
+  "scraped_at": "2026-01-30T23:57:28.663235",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 0.04,
+      "display": "0.04%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 16.09,
+      "display": "16.09%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 16.1,
+      "display": "16.10%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 3807.0,
+      "display": "3,807",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "FMR, LLC",
+      "shares": 73190000.0,
+      "shares_display": "73.19M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.41,
+      "percent_out_display": "1.41%",
+      "value": 20345850892.0,
+      "value_display": "20,345,850,892"
+    },
+    {
+      "holder": "JPMORGAN CHASE & CO",
+      "shares": 48980000.0,
+      "shares_display": "48.98M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.94,
+      "percent_out_display": "0.94%",
+      "value": 13617753272.0,
+      "value_display": "13,617,753,272"
+    },
+    {
+      "holder": "Sanders Capital, LLC",
+      "shares": 32280000.0,
+      "shares_display": "32.28M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.62,
+      "percent_out_display": "0.62%",
+      "value": 8973952312.0,
+      "value_display": "8,973,952,312"
+    },
+    {
+      "holder": "Capital World Investors",
+      "shares": 27740000.0,
+      "shares_display": "27.74M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.53,
+      "percent_out_display": "0.53%",
+      "value": 7711964640.0,
+      "value_display": "7,711,964,640"
+    },
+    {
+      "holder": "Capital International Investors",
+      "shares": 25640000.0,
+      "shares_display": "25.64M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.49,
+      "percent_out_display": "0.49%",
+      "value": 7128940538.0,
+      "value_display": "7,128,940,538"
+    },
+    {
+      "holder": "Fisher Asset Management, LLC",
+      "shares": 17830000.0,
+      "shares_display": "17.83M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.34,
+      "percent_out_display": "0.34%",
+      "value": 4957609306.0,
+      "value_display": "4,957,609,306"
+    },
+    {
+      "holder": "Blackrock Inc.",
+      "shares": 17180000.0,
+      "shares_display": "17.18M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.33,
+      "percent_out_display": "0.33%",
+      "value": 4776287976.0,
+      "value_display": "4,776,287,976"
+    },
+    {
+      "holder": "Van Eck Associates Corporation",
+      "shares": 15710000.0,
+      "shares_display": "15.71M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.3,
+      "percent_out_display": "0.30%",
+      "value": 4368530364.0,
+      "value_display": "4,368,530,364"
+    },
+    {
+      "holder": "Morgan Stanley",
+      "shares": 15090000.0,
+      "shares_display": "15.09M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.29,
+      "percent_out_display": "0.29%",
+      "value": 4195445896.0,
+      "value_display": "4,195,445,896"
+    },
+    {
+      "holder": "Bank of America Corporation",
+      "shares": 14940000.0,
+      "shares_display": "14.94M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.29,
+      "percent_out_display": "0.29%",
+      "value": 4152178254.0,
+      "value_display": "4,152,178,254"
+    }
+  ],
+  "top_mutual_fund_holders": [
+    {
+      "holder": "AMERICAN BALANCED FUND",
+      "shares": 20520000.0,
+      "shares_display": "20.52M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.4,
+      "percent_out_display": "0.40%",
+      "value": 5703810234.0,
+      "value_display": "5,703,810,234"
+    },
+    {
+      "holder": "VanEck ETF Trust-VanEck Semiconductor ETF",
+      "shares": 12850000.0,
+      "shares_display": "12.85M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.25,
+      "percent_out_display": "0.25%",
+      "value": 3572322240.0,
+      "value_display": "3,572,322,240"
+    },
+    {
+      "holder": "AMERICAN FUNDS FUNDAMENTAL INVESTORS",
+      "shares": 5480000.0,
+      "shares_display": "5.48M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.11,
+      "percent_out_display": "0.11%",
+      "value": 1524455812.0,
+      "value_display": "1,524,455,812"
+    },
+    {
+      "holder": "Fidelity Contrafund",
+      "shares": 5270000.0,
+      "shares_display": "5.27M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 0.1,
+      "percent_out_display": "0.10%",
+      "value": 1464796178.0,
+      "value_display": "1,464,796,178"
+    },
+    {
+      "holder": "AMERICAN MUTUAL FUND",
+      "shares": 5380000.0,
+      "shares_display": "5.38M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.1,
+      "percent_out_display": "0.10%",
+      "value": 1494283360.0,
+      "value_display": "1,494,283,360"
+    },
+    {
+      "holder": "VANGUARD WINDSOR FUNDS-Vanguard Windsor II Fund",
+      "shares": 4890000.0,
+      "shares_display": "4.89M",
+      "date_reported": "Oct 31, 2025",
+      "percent_out": 0.09,
+      "percent_out_display": "0.09%",
+      "value": 1359777230.0,
+      "value_display": "1,359,777,230"
+    },
+    {
+      "holder": "First Eagle Funds-First Eagle Global Fund",
+      "shares": 3510000.0,
+      "shares_display": "3.51M",
+      "date_reported": "Oct 31, 2025",
+      "percent_out": 0.07,
+      "percent_out_display": "0.07%",
+      "value": 977026830.0,
+      "value_display": "977,026,830"
+    },
+    {
+      "holder": "American Century ETF Trust-Avantis Emerging Markets Equity ETF",
+      "shares": 3540000.0,
+      "shares_display": "3.54M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.07,
+      "percent_out_display": "0.07%",
+      "value": 982967134.0,
+      "value_display": "982,967,134"
+    },
+    {
+      "holder": "Fidelity Securities Fund-Fidelity OTC Portfolio",
+      "shares": 3340000.0,
+      "shares_display": "3.34M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 0.06,
+      "percent_out_display": "0.06%",
+      "value": 929496336.0,
+      "value_display": "929,496,336"
+    },
+    {
+      "holder": "NEW ECONOMY FUND",
+      "shares": 3340000.0,
+      "shares_display": "3.34M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.06,
+      "percent_out_display": "0.06%",
+      "value": 927747160.0,
+      "value_display": "927,747,160"
+    }
+  ],
+  "insider_roster": [],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "sales": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "total_insider_shares_held": {
+      "shares": 10380000.0,
+      "shares_display": "10.38M",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 10,
+    "top_mutual_fund_holders": 10,
+    "insider_roster_count": 0,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 0
+  }
+}

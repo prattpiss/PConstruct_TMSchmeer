@@ -1,0 +1,92 @@
+{
+  "symbol": "AZULD",
+  "scraped_at": "2026-01-31T00:53:17.900538",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 0.0,
+      "display": "0.00%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 0.0,
+      "display": "0.00%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 0.0,
+      "display": "0.00%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 6.0,
+      "display": "6",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "Sanctuary Advisors, LLC",
+      "shares": 1.0,
+      "shares_display": "1",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.0,
+      "percent_out_display": "0.00%",
+      "value": 1066.0,
+      "value_display": "1,066"
+    }
+  ],
+  "top_mutual_fund_holders": [],
+  "insider_roster": [],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "sales": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "total_insider_shares_held": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 1,
+    "top_mutual_fund_holders": 0,
+    "insider_roster_count": 0,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 0
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "symbol": "NOVO-B.CO",
+  "scraped_at": "2026-01-30T21:01:59.396394",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 5.28,
+      "display": "5.28%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 32.95,
+      "display": "32.95%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 34.79,
+      "display": "34.79%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 1164.0,
+      "display": "1,164",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "Atlas Capital Advisors Inc",
+      "shares": 5220.0,
+      "shares_display": "5.22k",
+      "date_reported": "Jun 30, 2025",
+      "percent_out": 0.0,
+      "percent_out_display": "0.00%",
+      "value": 1928311.0,
+      "value_display": "1,928,311"
+    },
+    {
+      "holder": "LBMC Investment Advisors, LLC",
+      "shares": 7250.0,
+      "shares_display": "7.25k",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.0,
+      "percent_out_display": "0.00%",
+      "value": 2679237.0,
+      "value_display": "2,679,237"
+    },
+    {
+      "holder": "Pacer Advisors, Inc.",
+      "shares": 25980.0,
+      "shares_display": "25.98k",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.0,
+      "percent_out_display": "0.00%",
+      "value": 9602386.0,
+      "value_display": "9,602,386"
+    },
+    {
+      "holder": "Saranac Partners Ltd",
+      "shares": 13430.0,
+      "shares_display": "13.43k",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.0,
+      "percent_out_display": "0.00%",
+      "value": 4963425.0,
+      "value_display": "4,963,425"
+    },
+    {
+      "holder": "Steigerwald, Gordon & Koch, Inc.",
+      "shares": 60.0,
+      "shares_display": "60",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.0,
+      "percent_out_display": "0.00%",
+      "value": 22172.0,
+      "value_display": "22,172"
+    }
+  ],
+  "top_mutual_fund_holders": [
+    {
+      "holder": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
+      "shares": 46280000.0,
+      "shares_display": "46.28M",
+      "date_reported": "Oct 31, 2025",
+      "percent_out": 1.37,
+      "percent_out_display": "1.37%",
+      "value": 17103698418.0,
+      "value_display": "17,103,698,418"
+    },
+    {
+      "holder": "EuroPacific Growth Fund-EUPAC Fund",
+      "shares": 46290000.0,
+      "shares_display": "46.29M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.37,
+      "percent_out_display": "1.37%",
+      "value": 17105402413.0,
+      "value_display": "17,105,402,413"
+    },
+    {
+      "holder": "VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund",
+      "shares": 29510000.0,
+      "shares_display": "29.51M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.87,
+      "percent_out_display": "0.87%",
+      "value": 10906792278.0,
+      "value_display": "10,906,792,278"
+    },
+    {
+      "holder": "iShares Trust-iShares Core MSCI EAFE ETF",
+      "shares": 21910000.0,
+      "shares_display": "21.91M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.65,
+      "percent_out_display": "0.65%",
+      "value": 8095770015.0,
+      "value_display": "8,095,770,015"
+    },
+    {
+      "holder": "New World Fund Inc",
+      "shares": 12690000.0,
+      "shares_display": "12.69M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.37,
+      "percent_out_display": "0.37%",
+      "value": 4689764881.0,
+      "value_display": "4,689,764,881"
+    },
+    {
+      "holder": "Fidelity Concord Street Trust-Fidelity International Index Fund",
+      "shares": 11340000.0,
+      "shares_display": "11.34M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 0.33,
+      "percent_out_display": "0.33%",
+      "value": 4189993977.0,
+      "value_display": "4,189,993,977"
+    },
+    {
+      "holder": "iShares Trust-iShares MSCI EAFE ETF",
+      "shares": 11040000.0,
+      "shares_display": "11.04M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.33,
+      "percent_out_display": "0.33%",
+      "value": 4081427582.0,
+      "value_display": "4,081,427,582"
+    },
+    {
+      "holder": "CAPITAL WORLD GROWTH & INCOME FUND",
+      "shares": 10880000.0,
+      "shares_display": "10.88M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.32,
+      "percent_out_display": "0.32%",
+      "value": 4022544226.0,
+      "value_display": "4,022,544,226"
+    },
+    {
+      "holder": "NEW PERSPECTIVE FUND",
+      "shares": 10320000.0,
+      "shares_display": "10.32M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.3,
+      "percent_out_display": "0.30%",
+      "value": 3814962824.0,
+      "value_display": "3,814,962,824"
+    },
+    {
+      "holder": "Capital Income Builder",
+      "shares": 8730000.0,
+      "shares_display": "8.73M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.26,
+      "percent_out_display": "0.26%",
+      "value": 3226464816.0,
+      "value_display": "3,226,464,816"
+    }
+  ],
+  "insider_roster": [],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "sales": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "total_insider_shares_held": {
+      "shares": 234840000.0,
+      "shares_display": "234.84M",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 5,
+    "top_mutual_fund_holders": 10,
+    "insider_roster_count": 0,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 0
+  }
+}

@@ -1,0 +1,9 @@
+/* ── Ticker Tape ──────────────────────────────────────────── */
+
+.ticker-tape {
+  grid-area: ticker;
+  width: 100%;
+  height: 46px;
+  min-height: 46px;
+  overflow: hidden;
+}

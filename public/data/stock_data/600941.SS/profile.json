@@ -1,0 +1,117 @@
+{
+  "symbol": "600941.SS",
+  "scraped_at": "2026-01-30T23:05:44.323384",
+  "company_profile": {
+    "address": "No. 29 Financial Street Xicheng District Beijing, 100033 China",
+    "phone": null,
+    "website": "https://www.chinamobileltd.com/",
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "full_time_employees": 455405.0,
+    "full_time_employees_display": "455,405"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Biao He",
+      "title": "CEO & Executive Director",
+      "pay": 649000.0,
+      "pay_display": "649k",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1972
+    },
+    {
+      "name": "Mr. Ronghua Li",
+      "title": "CFO & Executive Director",
+      "pay": 787000.0,
+      "pay_display": "787k",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1966
+    },
+    {
+      "name": "Mr. Limin Wang",
+      "title": "Executive Director",
+      "pay": 66000.0,
+      "pay_display": "66k",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1969
+    },
+    {
+      "name": "Mr. Dong Zhang",
+      "title": "Deputy General Manager",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1969
+    },
+    {
+      "name": "Mr. Huidi Li",
+      "title": "Deputy General Manager",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1969
+    },
+    {
+      "name": "Mr. Zhongyue Chen",
+      "title": "Executive Chairman",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1971
+    },
+    {
+      "name": "Yuting Hu",
+      "title": "Accounting Supervisor",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Wai Lan Wong FCIS, FCS",
+      "title": "Company Secretary",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Jian Jun Cheng",
+      "title": "Deputy General Manager",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1972
+    }
+  ],
+  "description": "China Mobile Limited provides telecommunications and information related services in Mainland China and Hong Kong. The company offers voice, data, broadband, dedicated lines, internet data center, cloud computing, IoT, and other services for the customer, home, business, and new markets. It also provides design and consulting, communication engineering construction, planning, and facilities construction; and equipment maintenance services. In addition, the company engages in the IT system operation; platform research and development; provision of digital data solutions and digital content operation support and services; system integration and development; network engineering and operation and maintenance services, as well as provision of network planning and optimization and training services and information services; digital communication product design and sales; banking and non-banking finance; mobile cloud R&D, operation and support; electronic payment, e-commerce, and Internet-related; investment management; and provision of computer system integration, construction, maintenance, and related technology development services. Further, it involved in the infrastructure project construction; centralized park and data center operation; roaming; and engineering activities. The company was formerly known as China Mobile (Hong Kong) Limited and changed its name to China Mobile Limited in May 2006. China Mobile Limited was incorporated in 1997 and is based in Beijing, China. China Mobile Limited is a subsidiary of China Mobile Hong Kong (BVI) Limited.",
+  "corporate_governance": {
+    "quality_score": null,
+    "pillar_scores": null
+  },
+  "upcoming_events": [],
+  "recent_events": [
+    {
+      "date": "September 1, 2025 at 2:00 AM GMT+2",
+      "title": "Ex-Dividend Date",
+      "filing_link": null
+    }
+  ],
+  "summary": {
+    "total_executives": 9,
+    "has_description": true,
+    "description_length": 1573,
+    "has_governance_scores": false,
+    "total_upcoming_events": 0,
+    "total_recent_events": 1
+  }
+}

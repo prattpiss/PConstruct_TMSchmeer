@@ -1,0 +1,815 @@
+{
+  "symbol": "MSTR",
+  "scraped_at": "2026-01-28T04:37:15.750008",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 0.19,
+      "display": "0.19%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 59.13,
+      "display": "59.13%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 59.25,
+      "display": "59.25%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 1414.0,
+      "display": "1,414",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "Vanguard Group Inc",
+      "shares": 19880000.0,
+      "shares_display": "19.88M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 7.43,
+      "percent_out_display": "7.43%",
+      "value": 3212901190.0,
+      "value_display": "3,212,901,190"
+    },
+    {
+      "holder": "Capital International Investors",
+      "shares": 15010000.0,
+      "shares_display": "15.01M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 5.61,
+      "percent_out_display": "5.61%",
+      "value": 2426009813.0,
+      "value_display": "2,426,009,813"
+    },
+    {
+      "holder": "Blackrock Inc.",
+      "shares": 14660000.0,
+      "shares_display": "14.66M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 5.47,
+      "percent_out_display": "5.47%",
+      "value": 2368143329.0,
+      "value_display": "2,368,143,329"
+    },
+    {
+      "holder": "Morgan Stanley",
+      "shares": 8420000.0,
+      "shares_display": "8.42M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.14,
+      "percent_out_display": "3.14%",
+      "value": 1360015966.0,
+      "value_display": "1,360,015,966"
+    },
+    {
+      "holder": "State Street Corporation",
+      "shares": 5990000.0,
+      "shares_display": "5.99M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.24,
+      "percent_out_display": "2.24%",
+      "value": 967710386.0,
+      "value_display": "967,710,386"
+    },
+    {
+      "holder": "Clear Street Group Inc.",
+      "shares": 4780000.0,
+      "shares_display": "4.78M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.78,
+      "percent_out_display": "1.78%",
+      "value": 772028764.0,
+      "value_display": "772,028,764"
+    },
+    {
+      "holder": "JPMORGAN CHASE & CO",
+      "shares": 4750000.0,
+      "shares_display": "4.75M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.77,
+      "percent_out_display": "1.77%",
+      "value": 767725726.0,
+      "value_display": "767,725,726"
+    },
+    {
+      "holder": "Capital Research Global Investors",
+      "shares": 4210000.0,
+      "shares_display": "4.21M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.57,
+      "percent_out_display": "1.57%",
+      "value": 679485595.0,
+      "value_display": "679,485,595"
+    },
+    {
+      "holder": "Cantor Fitzgerald, L.P.",
+      "shares": 4010000.0,
+      "shares_display": "4.01M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.5,
+      "percent_out_display": "1.50%",
+      "value": 647853724.0,
+      "value_display": "647,853,724"
+    },
+    {
+      "holder": "Geode Capital Management, LLC",
+      "shares": 3740000.0,
+      "shares_display": "3.74M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.4,
+      "percent_out_display": "1.40%",
+      "value": 603688093.0,
+      "value_display": "603,688,093"
+    }
+  ],
+  "top_mutual_fund_holders": [
+    {
+      "holder": "GROWTH FUND OF AMERICA",
+      "shares": 18110000.0,
+      "shares_display": "18.11M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 6.77,
+      "percent_out_display": "6.77%",
+      "value": 2926745269.0,
+      "value_display": "2,926,745,269"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+      "shares": 8310000.000000001,
+      "shares_display": "8.31M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.1,
+      "percent_out_display": "3.10%",
+      "value": 1342420874.0,
+      "value_display": "1,342,420,874"
+    },
+    {
+      "holder": "AMERICAN FUNDS FUNDAMENTAL INVESTORS",
+      "shares": 6010000.0,
+      "shares_display": "6.01M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 2.24,
+      "percent_out_display": "2.24%",
+      "value": 971113907.0,
+      "value_display": "971,113,907"
+    },
+    {
+      "holder": "Invesco QQQ Trust, Series 1",
+      "shares": 6010000.0,
+      "shares_display": "6.01M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 2.24,
+      "percent_out_display": "2.24%",
+      "value": 970576977.0,
+      "value_display": "970,576,977"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Growth Index Fund",
+      "shares": 3070000.0,
+      "shares_display": "3.07M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.15,
+      "percent_out_display": "1.15%",
+      "value": 495452436.0,
+      "value_display": "495,452,436"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Extended Market Index Fund",
+      "shares": 2830000.0,
+      "shares_display": "2.83M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.06,
+      "percent_out_display": "1.06%",
+      "value": 456559968.0,
+      "value_display": "456,559,968"
+    },
+    {
+      "holder": "AMERICAN FUNDS INSURANCE SERIES-Growth Fund",
+      "shares": 2430000.0,
+      "shares_display": "2.43M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.91,
+      "percent_out_display": "0.91%",
+      "value": 392646837.0,
+      "value_display": "392,646,837"
+    },
+    {
+      "holder": "VANGUARD WORLD FUND-Vanguard Information Technology Index Fund",
+      "shares": 1670000.0,
+      "shares_display": "1.67M",
+      "date_reported": "Aug 31, 2025",
+      "percent_out": 0.62,
+      "percent_out_display": "0.62%",
+      "value": 269060918.0,
+      "value_display": "269,060,918"
+    },
+    {
+      "holder": "Fidelity Concord Street Trust-Fidelity Extended Market Index Fund",
+      "shares": 1380000.0,
+      "shares_display": "1.38M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 0.52,
+      "percent_out_display": "0.52%",
+      "value": 223152969.0,
+      "value_display": "223,152,969"
+    },
+    {
+      "holder": "Invesco Exchange-Traded Fund Trust II-Invesco NASDAQ 100 ETF",
+      "shares": 1030000.0,
+      "shares_display": "1.03M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.39,
+      "percent_out_display": "0.39%",
+      "value": 166792572.0,
+      "value_display": "166,792,572"
+    }
+  ],
+  "insider_roster": [
+    {
+      "name": "BROOKS BRIAN P",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Dec 19, 2025",
+      "shares_owned": 686.0,
+      "shares_owned_display": "686"
+    },
+    {
+      "name": "DIETZE JANE A",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Dec 19, 2025",
+      "shares_owned": 3286.0,
+      "shares_owned_display": "3,286"
+    },
+    {
+      "name": "KANG ANDREW",
+      "position": "Chief Financial Officer",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Dec 19, 2025",
+      "shares_owned": 22660.0,
+      "shares_owned_display": "22,660"
+    },
+    {
+      "name": "LE PHONG QUOC",
+      "position": "Chief Executive Officer",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Jun 18, 2025",
+      "shares_owned": 16390.0,
+      "shares_owned_display": "16,390"
+    },
+    {
+      "name": "MONTGOMERY JEANINE J.",
+      "position": "Officer",
+      "most_recent_transaction": "Sale",
+      "date": "Nov 18, 2025",
+      "shares_owned": 8733.0,
+      "shares_owned_display": "8,733"
+    },
+    {
+      "name": "PATTEN JARROD MICHAEL",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "May 30, 2025",
+      "shares_owned": 27020.0,
+      "shares_owned_display": "27,020"
+    },
+    {
+      "name": "RECHAN LESLIE JOSEPH",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "May 30, 2025",
+      "shares_owned": 25950.0,
+      "shares_owned_display": "25,950"
+    },
+    {
+      "name": "RICKERTSEN CARL JOHN",
+      "position": "Director",
+      "most_recent_transaction": "Purchase",
+      "date": "Jan 12, 2026",
+      "shares_owned": 5000.0,
+      "shares_owned_display": "5,000"
+    },
+    {
+      "name": "SHAO WEI-MING",
+      "position": "General Counsel",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Nov 19, 2025",
+      "shares_owned": 32726.0,
+      "shares_owned_display": "32,726"
+    },
+    {
+      "name": "WINIARSKI GREGG",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Dec 19, 2025",
+      "shares_owned": 686.0,
+      "shares_owned_display": "686"
+    }
+  ],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 122960.0,
+      "shares_display": "122,960",
+      "transactions": 14.0,
+      "transactions_display": "14"
+    },
+    "sales": {
+      "shares": 94045.0,
+      "shares_display": "94,045",
+      "transactions": 9.0,
+      "transactions_display": "9"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 28915.0,
+      "shares_display": "28,915",
+      "transactions": 23.0,
+      "transactions_display": "23"
+    },
+    "total_insider_shares_held": {
+      "shares": 548850.0,
+      "shares_display": "548.85k",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "5.60%",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [
+    {
+      "insider_name": "RICKERTSEN CARL JOHN",
+      "insider_position": "Director",
+      "transaction": "Purchase at price 155.88 per share.",
+      "type": "Direct",
+      "value": 779395.0,
+      "value_display": "779,395",
+      "date": "Jan 12, 2026"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 19, 2025"
+    },
+    {
+      "insider_name": "WINIARSKI GREGG",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Dec 19, 2025"
+    },
+    {
+      "insider_name": "BROOKS BRIAN P",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Dec 19, 2025"
+    },
+    {
+      "insider_name": "DIETZE JANE A",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Dec 19, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 69.12 per share.",
+      "type": "Direct",
+      "value": 359440.0,
+      "value_display": "359,440",
+      "date": "Nov 19, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 200.00 - 202.02 per share.",
+      "type": "Direct",
+      "value": 1045252.0,
+      "value_display": "1,045,252",
+      "date": "Nov 19, 2025"
+    },
+    {
+      "insider_name": "MONTGOMERY JEANINE J.",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 208.55 per share.",
+      "type": "Direct",
+      "value": 8968.0,
+      "value_display": "8,968",
+      "date": "Nov 18, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 69.12 per share.",
+      "type": "Direct",
+      "value": 359440.0,
+      "value_display": "359,440",
+      "date": "Nov 17, 2025"
+    },
+    {
+      "insider_name": "MONTGOMERY JEANINE J.",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Nov 17, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 200.00 - 200.48 per share.",
+      "type": "Direct",
+      "value": 1041248.0,
+      "value_display": "1,041,248",
+      "date": "Nov 17, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 40.46 - 69.12 per share.",
+      "type": "Direct",
+      "value": 1357622.0,
+      "value_display": "1,357,622",
+      "date": "Nov 13, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 220.62 - 234.43 per share.",
+      "type": "Direct",
+      "value": 1788930.0,
+      "value_display": "1,788,930",
+      "date": "Nov 13, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 69.12 per share.",
+      "type": "Direct",
+      "value": 737404.0,
+      "value_display": "737,404",
+      "date": "Nov 11, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 234.75 - 249.56 per share.",
+      "type": "Direct",
+      "value": 2583274.0,
+      "value_display": "2,583,274",
+      "date": "Nov 11, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 40.46 per share.",
+      "type": "Direct",
+      "value": 1213800.0,
+      "value_display": "1,213,800",
+      "date": "Oct 7, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 356.05 - 358.82 per share.",
+      "type": "Direct",
+      "value": 10721028.0,
+      "value_display": "10,721,028",
+      "date": "Oct 7, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 40.46 per share.",
+      "type": "Direct",
+      "value": 404600.0,
+      "value_display": "404,600",
+      "date": "Sep 18, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 355.79 per share.",
+      "type": "Direct",
+      "value": 3557890.0,
+      "value_display": "3,557,890",
+      "date": "Sep 18, 2025"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Conversion of Exercise of derivative security at price 19.74 per share.",
+      "type": "Direct",
+      "value": 370200.0,
+      "value_display": "370,200",
+      "date": "Aug 7, 2025"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Sale at price 390.00 - 400.00 per share.",
+      "type": "Direct",
+      "value": 7406250.0,
+      "value_display": "7,406,250",
+      "date": "Aug 7, 2025"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Conversion of Exercise of derivative security at price 19.74 per share.",
+      "type": "Direct",
+      "value": 123400.0,
+      "value_display": "123,400",
+      "date": "Aug 5, 2025"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Sale at price 386.32 per share.",
+      "type": "Direct",
+      "value": 2414500.0,
+      "value_display": "2,414,500",
+      "date": "Aug 5, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 40.46 per share.",
+      "type": "Direct",
+      "value": 441014.0,
+      "value_display": "441,014",
+      "date": "Jul 14, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 440.98 - 455.14 per share.",
+      "type": "Direct",
+      "value": 4892895.0,
+      "value_display": "4,892,895",
+      "date": "Jul 14, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 40.46 per share.",
+      "type": "Direct",
+      "value": 404600.0,
+      "value_display": "404,600",
+      "date": "Jul 11, 2025"
+    },
+    {
+      "insider_name": "MONTGOMERY JEANINE J.",
+      "insider_position": "Officer",
+      "transaction": "Conversion of Exercise of derivative security at price 40.46 - 69.12 per share.",
+      "type": "Direct",
+      "value": 2307556.0,
+      "value_display": "2,307,556",
+      "date": "Jul 11, 2025"
+    },
+    {
+      "insider_name": "MONTGOMERY JEANINE J.",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 430.54 per share.",
+      "type": "Direct",
+      "value": 18836125.0,
+      "value_display": "18,836,125",
+      "date": "Jul 11, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 425.08 - 437.82 per share.",
+      "type": "Direct",
+      "value": 4319846.0,
+      "value_display": "4,319,846",
+      "date": "Jul 11, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Conversion of Exercise of derivative security at price 17.50 - 40.46 per share.",
+      "type": "Direct",
+      "value": 1837150.0,
+      "value_display": "1,837,150",
+      "date": "Jul 10, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 401.47 - 422.14 per share.",
+      "type": "Direct",
+      "value": 21419696.0,
+      "value_display": "21,419,696",
+      "date": "Jul 10, 2025"
+    },
+    {
+      "insider_name": "LE PHONG QUOC",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jun 18, 2025"
+    },
+    {
+      "insider_name": "MONTGOMERY JEANINE J.",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 370.70 - 377.14 per share.",
+      "type": "Direct",
+      "value": 127343.0,
+      "value_display": "127,343",
+      "date": "Jun 6, 2025"
+    },
+    {
+      "insider_name": "LE PHONG QUOC",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Sale at price 370.70 - 377.14 per share.",
+      "type": "Direct",
+      "value": 1983194.0,
+      "value_display": "1,983,194",
+      "date": "Jun 6, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 370.70 - 377.14 per share.",
+      "type": "Direct",
+      "value": 637094.0,
+      "value_display": "637,094",
+      "date": "Jun 6, 2025"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Sale at price 370.70 - 377.14 per share.",
+      "type": "Direct",
+      "value": 703012.0,
+      "value_display": "703,012",
+      "date": "Jun 6, 2025"
+    },
+    {
+      "insider_name": "LE PHONG QUOC",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jun 5, 2025"
+    },
+    {
+      "insider_name": "SHAO WEI-MING",
+      "insider_position": "General Counsel",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jun 5, 2025"
+    },
+    {
+      "insider_name": "KANG ANDREW",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jun 5, 2025"
+    },
+    {
+      "insider_name": "MONTGOMERY JEANINE J.",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jun 5, 2025"
+    },
+    {
+      "insider_name": "RICKERTSEN CARL JOHN",
+      "insider_position": "Director",
+      "transaction": "Sale at price 379.07 per share.",
+      "type": "Direct",
+      "value": 371492.0,
+      "value_display": "371,492",
+      "date": "Jun 3, 2025"
+    },
+    {
+      "insider_name": "RICKERTSEN CARL JOHN",
+      "insider_position": "Director",
+      "transaction": "Conversion of Exercise of derivative security at price 26.47 - 152.45 per share.",
+      "type": "Direct",
+      "value": 1130267.0,
+      "value_display": "1,130,267",
+      "date": "Jun 2, 2025"
+    },
+    {
+      "insider_name": "RICKERTSEN CARL JOHN",
+      "insider_position": "Director",
+      "transaction": "Sale at price 372.33 - 373.70 per share.",
+      "type": "Direct",
+      "value": 9827744.0,
+      "value_display": "9,827,744",
+      "date": "Jun 2, 2025"
+    },
+    {
+      "insider_name": "RECHAN LESLIE JOSEPH",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "May 30, 2025"
+    },
+    {
+      "insider_name": "PATTEN JARROD MICHAEL",
+      "insider_position": "Director",
+      "transaction": "Conversion of Exercise of derivative security at price 17.60 per share.",
+      "type": "Direct",
+      "value": 260450.0,
+      "value_display": "260,450",
+      "date": "May 30, 2025"
+    },
+    {
+      "insider_name": "PATTEN JARROD MICHAEL",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "May 30, 2025"
+    },
+    {
+      "insider_name": "GRAHAM STEPHEN X",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "May 30, 2025"
+    },
+    {
+      "insider_name": "PATTEN JARROD MICHAEL",
+      "insider_position": "Director",
+      "transaction": "Sale at price 364.42 - 372.00 per share.",
+      "type": "Direct",
+      "value": 3501759.0,
+      "value_display": "3,501,759",
+      "date": "May 30, 2025"
+    },
+    {
+      "insider_name": "PATTEN JARROD MICHAEL",
+      "insider_position": "Director",
+      "transaction": "Conversion of Exercise of derivative security at price 17.60 per share.",
+      "type": "Direct",
+      "value": 29917.0,
+      "value_display": "29,917",
+      "date": "May 27, 2025"
+    },
+    {
+      "insider_name": "PATTEN JARROD MICHAEL",
+      "insider_position": "Director",
+      "transaction": "Sale at price 371.23 per share.",
+      "type": "Direct",
+      "value": 241300.0,
+      "value_display": "241,300",
+      "date": "May 27, 2025"
+    }
+  ],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 10,
+    "top_mutual_fund_holders": 10,
+    "insider_roster_count": 10,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 50
+  }
+}

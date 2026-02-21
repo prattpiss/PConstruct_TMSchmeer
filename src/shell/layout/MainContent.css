@@ -1,0 +1,65 @@
+/* Main content area styles */
+
+.main {
+  overflow-x: hidden;
+  background: var(--color-bg-app);
+  padding: var(--space-xs);
+  position: relative; /* for maximized panels */
+}
+
+/* ── Viewport Mode A: Fixed (panels fill screen exactly) ── */
+.main--viewport-fixed {
+  overflow-y: hidden;
+}
+.main--viewport-fixed > .view-grid {
+  height: 100%;
+}
+
+/* ── Viewport Mode B: Scrollable (panels have natural height) */
+.main--viewport-scrollable {
+  overflow-y: auto;
+}
+.main--viewport-scrollable > .view-grid {
+  height: auto;
+  min-height: 100%;
+}
+
+/* Single global scrollbar — no nested scroll containers */
+.main::-webkit-scrollbar {
+  width: 8px;
+}
+.main::-webkit-scrollbar-track {
+  background: var(--color-scrollbar-track);
+}
+.main::-webkit-scrollbar-thumb {
+  background: var(--color-scrollbar-thumb);
+  border-radius: var(--border-radius-sm);
+}
+.main::-webkit-scrollbar-thumb:hover {
+  background: var(--color-scrollbar-thumb-hover);
+}
+
+/* ── Density Modes ─────────────────────────────────────── */
+[data-density='compact'] {
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --panel-padding: 4px;
+  --panel-header-height: 28px;
+  --control-height-sm: 20px;
+  --control-height-md: 28px;
+  --font-size-sm: 11px;
+  --font-size-base: 12px;
+}
+
+[data-density='spacious'] {
+  --space-xs: 12px;
+  --space-sm: 16px;
+  --space-md: 20px;
+  --panel-padding: 12px;
+  --panel-header-height: 40px;
+  --control-height-sm: 28px;
+  --control-height-md: 36px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+}

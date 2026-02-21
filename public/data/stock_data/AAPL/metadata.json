@@ -1,0 +1,59 @@
+{
+  "symbol": "AAPL",
+  "scrape_started": "2026-01-28T05:04:57.472313",
+  "scrape_completed": "2026-01-28T05:09:20.535717",
+  "total_time_seconds": 263.06,
+  "pages_scraped": {
+    "summary": {
+      "status": "success",
+      "time_seconds": 19.8,
+      "file": "summary.json"
+    },
+    "profile": {
+      "status": "success",
+      "time_seconds": 18.4,
+      "file": "profile.json"
+    },
+    "holders": {
+      "status": "success",
+      "time_seconds": 36.2,
+      "file": "holders.json"
+    },
+    "statistics": {
+      "status": "failed",
+      "time_seconds": 27.8
+    },
+    "financials": {
+      "status": "success",
+      "time_seconds": 66.05,
+      "file": "financials.json"
+    },
+    "analysis": {
+      "status": "success",
+      "time_seconds": 16.8,
+      "file": "analysis.json"
+    },
+    "historical": {
+      "status": "success",
+      "time_seconds": 26.17,
+      "file": "historical.json"
+    },
+    "options_default": {
+      "status": "success",
+      "time_seconds": 37.66,
+      "file": "options_default.json"
+    }
+  },
+  "status": "completed",
+  "files": {
+    "summary": "summary.json",
+    "profile": "profile.json",
+    "holders": "holders.json",
+    "financials": "financials.json",
+    "analysis": "analysis.json",
+    "historical": "historical.json",
+    "options_default": "options_default.json"
+  },
+  "success_count": 7,
+  "total_pages": 8
+}

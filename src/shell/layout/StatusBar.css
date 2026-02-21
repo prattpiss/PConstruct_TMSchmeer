@@ -1,0 +1,64 @@
+/* Status bar styles */
+
+.statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 24px;
+  padding: 0 var(--space-sm);
+  background: var(--color-bg-panel);
+  border-top: var(--border-width) solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  user-select: none;
+}
+
+.statusbar__left,
+.statusbar__right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.statusbar__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xxs);
+}
+
+.statusbar__label {
+  color: var(--color-text-muted);
+}
+
+.statusbar__value {
+  color: var(--color-text-secondary);
+}
+
+.statusbar__separator {
+  color: var(--color-border);
+}
+
+.statusbar__item--ready {
+  color: var(--color-positive);
+}
+
+/* ── Inspector Button ── */
+.statusbar__inspector-btn {
+  background: none;
+  border: 1px solid transparent;
+  color: var(--color-accent, #3b82f6);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  cursor: pointer;
+  padding: 1px 8px;
+  border-radius: 3px;
+  transition: all 0.12s ease;
+  white-space: nowrap;
+}
+
+.statusbar__inspector-btn:hover {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: var(--color-accent);
+  color: var(--color-text-primary);
+}

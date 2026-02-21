@@ -1,0 +1,75 @@
+{
+  "symbol": "AZULD",
+  "scraped_at": "2026-01-31T00:45:35.675405",
+  "company_profile": {
+    "address": "Avenida Marcos Penteado de Ulh\u00f4a Rodrigues n. 939, 8th floor EdifIcio JatobA CondomAnio Castelo Branco Office Park TamborE Barueri, SP 06460-040 Brazil",
+    "phone": "55 11 4831 2880",
+    "website": "https://www.voeazul.com.br/",
+    "sector": "Industrials",
+    "industry": "Airlines",
+    "full_time_employees": 15367.0,
+    "full_time_employees_display": "15,367"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. John Peter Rodgerson",
+      "title": "CEO & Member of Board of Executive Officers",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1976
+    },
+    {
+      "name": "Mr. Alexandre Wagner Malfitani",
+      "title": "CFO, Investor Relations Officer & Member of Board of Executive Officers",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1972
+    },
+    {
+      "name": "Mr. Abhi Manoj Shah",
+      "title": "Chief Revenue Officer & Member of Board of Executive Officers",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1978
+    },
+    {
+      "name": "Mr. Daniel Tkacz",
+      "title": "Chief Technical Officer & Member of Board of Executive Officers",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1981
+    },
+    {
+      "name": "Mr. Jason Ward",
+      "title": "Vice President of People & Customers",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    }
+  ],
+  "description": "Azul S.A., together with its subsidiaries, provides air transportation services in Brazil and internationally. It is also involved in the cargo or mail; passenger charter; development of frequent-flyer programs; intellectual property owner; travel packages; funding: aircraft financing; and provision of maintenance and hangarage services for aircraft, engines, parts and pieces, aircraft acquisition, and lease services. As of December 31, 2023, the company operated approximately 980 daily departures to 160 destinations through a network of 400 non-stop routes; with an operating fleet of 181 aircraft and a passenger contractual fleet of 185 aircraft. The company was incorporated in 2008 and is headquartered in Barueri, Brazil. On May 28, 2025, Azul S.A. along with its affiliates, filed a voluntary petition for reorganization under Chapter 11 in the U.S. Bankruptcy Court for the Southern District of New York.",
+  "corporate_governance": {
+    "quality_score": null,
+    "pillar_scores": null
+  },
+  "upcoming_events": [],
+  "recent_events": [],
+  "summary": {
+    "total_executives": 5,
+    "has_description": true,
+    "description_length": 918,
+    "has_governance_scores": false,
+    "total_upcoming_events": 0,
+    "total_recent_events": 0
+  }
+}

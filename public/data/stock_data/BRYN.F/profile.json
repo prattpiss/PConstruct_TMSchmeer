@@ -1,0 +1,122 @@
+{
+  "symbol": "BRYN.F",
+  "scraped_at": "2026-01-30T21:50:11.038520",
+  "company_profile": {
+    "address": "3555 Farnam Street Omaha, NE 68131 United States",
+    "phone": "402 346 1400",
+    "website": "https://www.berkshirehathaway.com/",
+    "sector": "Financial Services",
+    "industry": "Insurance - Diversified",
+    "full_time_employees": 392400.0,
+    "full_time_employees_display": "392,400"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Gregory Edward Abel",
+      "title": "CEO, President & Director",
+      "pay": 17550000.0,
+      "pay_display": "17.55M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1962
+    },
+    {
+      "name": "Mr. Marc David Hamburg",
+      "title": "Senior VP, CFO & Secretary",
+      "pay": 3410000.0,
+      "pay_display": "3.41M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1950
+    },
+    {
+      "name": "Mr. Ajit Jain",
+      "title": "Vice Chairman of Insurance Operations & Director",
+      "pay": 17550000.0,
+      "pay_display": "17.55M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1952
+    },
+    {
+      "name": "Mr. Daniel Jerome Jaksich",
+      "title": "VP, Controller & Principal Accounting Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Michael J. O'Sullivan",
+      "title": "Senior VP & General Counsel",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Adam M. Johnson",
+      "title": "President of Consumer Products, Service & Retailing",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1972
+    },
+    {
+      "name": "Mr. Kerby S. Ham",
+      "title": "Treasurer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Peter James Eastwood",
+      "title": "CEO & President of Specialty Insurance",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Kara Lee Raiguel",
+      "title": "CEO & President of General Re Unit",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    }
+  ],
+  "description": "Berkshire Hathaway Inc., through its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and geothermal sources; operates natural gas distribution and storage facilities, interstate pipelines, liquefied natural gas facilities, and compressor and meter stations; and holds interest in coal mining assets. It also manufactures boxed chocolates and other confectionery products; specialty chemicals, metal cutting tools, and components for aerospace and power generation applications; prefabricated and site-built residential homes, flooring products; insulation, roofing, and engineered products; building and engineered components; paints and coatings; and bricks and masonry products, as well as offers manufactured and site-built home construction, and related lending and financial services. In addition, the company provides recreational vehicles, apparel, footwear, toys, jewelry, custom picture framing products, alkaline batteries, logistics services, and professional aviation training and shared aircraft ownership programs; castings, forgings, fasteners/fastener systems, aerostructures, and precision components; and cobalt, nickel, and titanium alloys. Further, it distributes televisions and information, and grocery and non-food consumer products; franchises and services quick service restaurants; and distributes electronic components. Additionally, it retails automobiles; furniture, bedding, and accessories; household appliances, electronics, and floor coverings; watches, crystal, china, stemware, flatware, gifts, and collectibles; sells kitchenware; and motorcycle clothing and equipment. The company was incorporated in 1998 and is headquartered in Omaha, Nebraska.",
+  "corporate_governance": {
+    "quality_score": 10,
+    "pillar_scores": {
+      "audit": 10,
+      "board": 10,
+      "shareholder_rights": 10,
+      "compensation": 10
+    }
+  },
+  "upcoming_events": [
+    {
+      "date": "February 28, 2026 at 10:00 PM GMT+1",
+      "title": "Berkshire Hathaway Inc. Earnings Date",
+      "filing_link": null
+    }
+  ],
+  "recent_events": [],
+  "summary": {
+    "total_executives": 9,
+    "has_description": true,
+    "description_length": 1986,
+    "has_governance_scores": true,
+    "total_upcoming_events": 1,
+    "total_recent_events": 0
+  }
+}

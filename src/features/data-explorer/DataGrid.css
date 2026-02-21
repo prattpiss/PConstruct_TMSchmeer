@@ -1,0 +1,121 @@
+/* ============================================================
+   DATA GRID STYLES
+   ============================================================
+   Bloomberg-style spreadsheet:
+   - Fixed header
+   - Fixed date column
+   - Monospace, right-aligned, tabular-nums
+   - Semantic colors for positive/negative
+   - Minimal grid lines, high density
+   ============================================================ */
+
+.datagrid {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  outline: none;
+}
+
+.datagrid:focus-visible {
+  outline: none;
+}
+
+.datagrid__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Header ────────────────────────────────────────────── */
+
+.datagrid__th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: var(--space-xxs) var(--space-xs);
+  background: var(--color-bg-elevated);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-xs);
+  text-align: right;
+  white-space: nowrap;
+  border-bottom: var(--border-width) solid var(--color-border-strong);
+  user-select: none;
+}
+
+.datagrid__th--date {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  width: 100px;
+  min-width: 100px;
+}
+
+/* ── Rows ──────────────────────────────────────────────── */
+
+.datagrid__row {
+  border-bottom: var(--border-width) solid var(--color-border-subtle);
+  transition: background var(--transition-fast);
+}
+.datagrid__row:hover {
+  background: var(--color-bg-hover);
+}
+.datagrid__row--active {
+  background: var(--color-bg-active);
+}
+
+/* ── Cells ─────────────────────────────────────────────── */
+
+.datagrid__cell {
+  padding: var(--space-xxs) var(--space-xs);
+  text-align: right;
+  white-space: nowrap;
+  color: var(--color-text-primary);
+  cursor: default;
+}
+
+.datagrid__cell--date {
+  text-align: left;
+  color: var(--color-text-muted);
+  position: sticky;
+  left: 0;
+  background: var(--color-bg-panel);
+  z-index: 1;
+}
+.datagrid__row:hover .datagrid__cell--date {
+  background: var(--color-bg-hover);
+}
+.datagrid__row--active .datagrid__cell--date {
+  background: var(--color-bg-active);
+}
+
+.datagrid__cell--selected {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+  background: var(--color-info-dim);
+}
+
+/* ── Semantic Colors ───────────────────────────────────── */
+
+.datagrid__cell--positive {
+  color: var(--color-positive);
+}
+
+.datagrid__cell--negative {
+  color: var(--color-negative);
+}
+
+/* ── Empty State ───────────────────────────────────────── */
+
+.datagrid__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}

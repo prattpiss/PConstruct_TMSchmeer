@@ -1,0 +1,137 @@
+{
+  "symbol": "XONA.F",
+  "scraped_at": "2026-01-30T22:15:51.495747",
+  "company_profile": {
+    "address": "22777 Springwoods Village Parkway Spring, TX 77389-1425 United States",
+    "phone": "972-940-6000",
+    "website": "https://corporate.exxonmobil.com/",
+    "sector": "Energy",
+    "industry": "Oil & Gas Integrated",
+    "full_time_employees": 61000.0,
+    "full_time_employees_display": "61,000"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Darren W. Woods",
+      "title": "Chairman of the Board, President & CEO",
+      "pay": 5770000.0,
+      "pay_display": "5.77M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1965
+    },
+    {
+      "name": "Ms. Kathryn A. Mikells",
+      "title": "Senior VP & CFO",
+      "pay": 3540000.0,
+      "pay_display": "3.54M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1966
+    },
+    {
+      "name": "Mr. Neil A. Chapman",
+      "title": "Senior Vice President",
+      "pay": 3800000.0,
+      "pay_display": "3.8M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1962
+    },
+    {
+      "name": "Mr. Jack P. Williams Jr.",
+      "title": "Senior Vice President",
+      "pay": 3870000.0,
+      "pay_display": "3.87M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1964
+    },
+    {
+      "name": "Mr. Jon M. Gibbs",
+      "title": "Senior President of ExxonMobil Global Operations",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1973
+    },
+    {
+      "name": "Mr. Leonard M. Fox",
+      "title": "VP of Tax, Principal Accounting Officer & Controller",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1964
+    },
+    {
+      "name": "Mr. James R. Chapman",
+      "title": "VP of Investor Relations & Treasurer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1970
+    },
+    {
+      "name": "Mr. Jeffrey A. Taylor",
+      "title": "VP, General Counsel & Secretary",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1965
+    },
+    {
+      "name": "Inge A. Van Coppenolle",
+      "title": "Vice President of Human Resources",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Tracey C. Gunnlaugsson",
+      "title": "President of Global Trading",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    }
+  ],
+  "description": "Exxon Mobil Corporation engages in the exploration and production of crude oil and natural gas in the United States, Guyana, Canada, the United Kingdom, Singapore, France, and internationally. It operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. The Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. The Chemical Products segment manufactures and sells petrochemicals, including olefins, polyolefins, and intermediates. The Specialty Products segment offers performance products, including finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It also involved in the manufacture, trading, transportation, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima systems, carbon materials, and lithium. In addition, the company offers sustainable aviation fuel. It sells its products under the Exxon, Esso, and Mobil brands. Exxon Mobil Corporation was founded in 1870 and is headquartered in Spring, Texas.",
+  "corporate_governance": {
+    "quality_score": 7,
+    "pillar_scores": {
+      "audit": 10,
+      "board": 6,
+      "shareholder_rights": 1,
+      "compensation": 9
+    }
+  },
+  "upcoming_events": [
+    {
+      "date": "January 30, 2026 at 7:00 AM GMT+1",
+      "title": "Exxon Mobil Corporation Earnings Date",
+      "filing_link": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "November 14, 2025 at 1:00 AM GMT+1",
+      "title": "Ex-Dividend Date",
+      "filing_link": null
+    }
+  ],
+  "summary": {
+    "total_executives": 10,
+    "has_description": true,
+    "description_length": 1276,
+    "has_governance_scores": true,
+    "total_upcoming_events": 1,
+    "total_recent_events": 1
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "symbol": "XONA.F",
+  "scraped_at": "2026-01-30T22:24:08.505755",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 0.09,
+      "display": "0.09%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 66.46,
+      "display": "66.46%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 66.52,
+      "display": "66.52%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 5086.0,
+      "display": "5,086",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "Vanguard Group Inc",
+      "shares": 429760000.0,
+      "shares_display": "429.76M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 10.19,
+      "percent_out_display": "10.19%",
+      "value": 50797810116.0,
+      "value_display": "50,797,810,116"
+    },
+    {
+      "holder": "Blackrock Inc.",
+      "shares": 309820000.0,
+      "shares_display": "309.82M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 7.35,
+      "percent_out_display": "7.35%",
+      "value": 36620319519.0,
+      "value_display": "36,620,319,519"
+    },
+    {
+      "holder": "State Street Corporation",
+      "shares": 206700000.0,
+      "shares_display": "206.7M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 4.9,
+      "percent_out_display": "4.90%",
+      "value": 24431765142.0,
+      "value_display": "24,431,765,142"
+    },
+    {
+      "holder": "JPMORGAN CHASE & CO",
+      "shares": 150080000.0,
+      "shares_display": "150.08M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.56,
+      "percent_out_display": "3.56%",
+      "value": 17738865251.0,
+      "value_display": "17,738,865,251"
+    },
+    {
+      "holder": "FMR, LLC",
+      "shares": 127360000.0,
+      "shares_display": "127.36M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.02,
+      "percent_out_display": "3.02%",
+      "value": 15053501978.0,
+      "value_display": "15,053,501,978"
+    },
+    {
+      "holder": "Geode Capital Management, LLC",
+      "shares": 96150000.0,
+      "shares_display": "96.15M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.28,
+      "percent_out_display": "2.28%",
+      "value": 11365433829.0,
+      "value_display": "11,365,433,829"
+    },
+    {
+      "holder": "Morgan Stanley",
+      "shares": 74910000.0,
+      "shares_display": "74.91M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.78,
+      "percent_out_display": "1.78%",
+      "value": 8854811404.0,
+      "value_display": "8,854,811,404"
+    },
+    {
+      "holder": "Bank of America Corporation",
+      "shares": 74320000.0,
+      "shares_display": "74.32M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.76,
+      "percent_out_display": "1.76%",
+      "value": 8784080762.0,
+      "value_display": "8,784,080,762"
+    },
+    {
+      "holder": "NORGES BANK",
+      "shares": 57180000.0,
+      "shares_display": "57.18M",
+      "date_reported": "Jun 30, 2025",
+      "percent_out": 1.36,
+      "percent_out_display": "1.36%",
+      "value": 6758363541.0,
+      "value_display": "6,758,363,541"
+    },
+    {
+      "holder": "Bank Of New York Mellon Corporation",
+      "shares": 46070000.0,
+      "shares_display": "46.07M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.09,
+      "percent_out_display": "1.09%",
+      "value": 5445945595.0,
+      "value_display": "5,445,945,595"
+    }
+  ],
+  "top_mutual_fund_holders": [
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+      "shares": 134180000.0,
+      "shares_display": "134.18M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.18,
+      "percent_out_display": "3.18%",
+      "value": 15860003015.0,
+      "value_display": "15,860,003,015"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard 500 Index Fund",
+      "shares": 105180000.0,
+      "shares_display": "105.18M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.49,
+      "percent_out_display": "2.49%",
+      "value": 12431981833.0,
+      "value_display": "12,431,981,833"
+    },
+    {
+      "holder": "iShares Trust-iShares Core S&P 500 ETF",
+      "shares": 54830000.0,
+      "shares_display": "54.83M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.3,
+      "percent_out_display": "1.30%",
+      "value": 6480839640.0,
+      "value_display": "6,480,839,640"
+    },
+    {
+      "holder": "Fidelity Concord Street Trust-Fidelity 500 Index Fund",
+      "shares": 53840000.0,
+      "shares_display": "53.84M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 1.28,
+      "percent_out_display": "1.28%",
+      "value": 6363990315.0,
+      "value_display": "6,363,990,315"
+    },
+    {
+      "holder": "SELECT SECTOR SPDR TRUST-State Street Energy Select Sector SPDR ETF",
+      "shares": 52130000.0,
+      "shares_display": "52.13M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.24,
+      "percent_out_display": "1.24%",
+      "value": 6161283939.0,
+      "value_display": "6,161,283,939"
+    },
+    {
+      "holder": "SPDR S&P 500 ETF TRUST",
+      "shares": 51370000.0,
+      "shares_display": "51.37M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.22,
+      "percent_out_display": "1.22%",
+      "value": 6071445322.0,
+      "value_display": "6,071,445,322"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Value Index Fund",
+      "shares": 38280000.0,
+      "shares_display": "38.28M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.91,
+      "percent_out_display": "0.91%",
+      "value": 4525203315.0,
+      "value_display": "4,525,203,315"
+    },
+    {
+      "holder": "VANGUARD INSTITUTIONAL INDEX FUNDS-Vanguard Institutional Index Fund",
+      "shares": 24850000.0,
+      "shares_display": "24.85M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.59,
+      "percent_out_display": "0.59%",
+      "value": 2937540011.0,
+      "value_display": "2,937,540,011"
+    },
+    {
+      "holder": "VANGUARD SPECIALIZED FUNDS-Vanguard Dividend Appreciation Index Fund",
+      "shares": 23330000.0,
+      "shares_display": "23.33M",
+      "date_reported": "Oct 31, 2025",
+      "percent_out": 0.55,
+      "percent_out_display": "0.55%",
+      "value": 2757663610.0,
+      "value_display": "2,757,663,610"
+    },
+    {
+      "holder": "Fidelity Rutland Square TRT II-Strategic Advisers Fidelity U.S. Total",
+      "shares": 17030000.0,
+      "shares_display": "17.03M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 0.4,
+      "percent_out_display": "0.40%",
+      "value": 2012921835.0,
+      "value_display": "2,012,921,835"
+    }
+  ],
+  "insider_roster": [
+    {
+      "name": "ANGELAKIS MICHAEL J",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 23500.0,
+      "shares_owned_display": "23,500"
+    },
+    {
+      "name": "BRALY ANGELA F",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 34475.0,
+      "shares_owned_display": "34,475"
+    },
+    {
+      "name": "DREYFUS MARIA S",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 40756.0,
+      "shares_owned_display": "40,756"
+    },
+    {
+      "name": "GARLAND GREGORY C.",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 10839.0,
+      "shares_owned_display": "10,839"
+    },
+    {
+      "name": "HIETALA KAISA",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 20500.0,
+      "shares_owned_display": "20,500"
+    },
+    {
+      "name": "HOOLEY JOSEPH L.",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 23218.0,
+      "shares_owned_display": "23,218"
+    },
+    {
+      "name": "KANDARIAN STEVEN A",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 28000.0,
+      "shares_owned_display": "28,000"
+    },
+    {
+      "name": "KARSNER ALEXANDER A",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 37500.0,
+      "shares_owned_display": "37,500"
+    },
+    {
+      "name": "KELLNER LAWRENCE W.",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 15500.0,
+      "shares_owned_display": "15,500"
+    },
+    {
+      "name": "POWELL DINA H",
+      "position": "Director",
+      "most_recent_transaction": "Stock Award(Grant)",
+      "date": "Jan 2, 2026",
+      "shares_owned": 13000.0,
+      "shares_owned_display": "13,000"
+    }
+  ],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "sales": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "total_insider_shares_held": {
+      "shares": 3670000.0,
+      "shares_display": "3.67M",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [
+    {
+      "insider_name": "ANGELAKIS MICHAEL J",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "HIETALA KAISA",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "POWELL DINA H",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "DREYFUS MARIA S",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "GARLAND GREGORY C.",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "KELLNER LAWRENCE W.",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "KARSNER ALEXANDER A",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "HOOLEY JOSEPH L.",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "BRALY ANGELA F",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "KANDARIAN STEVEN A",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "HARRIS JOHN D. II",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "UBBEN JEFFREY W",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2026"
+    },
+    {
+      "insider_name": "CHAPMAN NEIL A",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 18, 2025"
+    },
+    {
+      "insider_name": "TALLEY DARRIN L",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 117.19 per share.",
+      "type": "Indirect",
+      "value": 351570.0,
+      "value_display": "351,570",
+      "date": "Dec 17, 2025"
+    },
+    {
+      "insider_name": "TALLEY DARRIN L",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 118.75 per share.",
+      "type": "Indirect",
+      "value": 356250.0,
+      "value_display": "356,250",
+      "date": "Dec 15, 2025"
+    },
+    {
+      "insider_name": "ANGELAKIS MICHAEL J",
+      "insider_position": "Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 12, 2025"
+    },
+    {
+      "insider_name": "WILLIAMS JACK P JR",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 11, 2025"
+    },
+    {
+      "insider_name": "TAYLOR JEFFREY ALLEN",
+      "insider_position": "General Counsel",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "CROCKER MATTHEW RICHARD",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Indirect",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "FOX LEONARD M.",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "GIBBS JON M.",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "TALLEY DARRIN L",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "AMMANN DANIEL",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "CHAPMAN JAMES R.",
+      "insider_position": "Officer and Treasurer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "CHAPMAN NEIL A",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "WOODS DARREN W.",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "WILLIAMS JACK P JR",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "MIKELLS KATHRYN A",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2025"
+    },
+    {
+      "insider_name": "GARLAND GREGORY C.",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 3, 2025"
+    },
+    {
+      "insider_name": "TALLEY DARRIN L",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 110.45 per share.",
+      "type": "Indirect",
+      "value": 238351.0,
+      "value_display": "238,351",
+      "date": "Aug 22, 2025"
+    },
+    {
+      "insider_name": "CHAPMAN NEIL A",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "May 5, 2025"
+    },
+    {
+      "insider_name": "TALLEY DARRIN L",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 113.00 per share.",
+      "type": "Indirect",
+      "value": 237300.0,
+      "value_display": "237,300",
+      "date": "Mar 17, 2025"
+    },
+    {
+      "insider_name": "WILLIAMS JACK P JR",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Feb 4, 2025"
+    },
+    {
+      "insider_name": "TALLEY DARRIN L",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 110.00 per share.",
+      "type": "Indirect",
+      "value": 231000.0,
+      "value_display": "231,000",
+      "date": "Feb 4, 2025"
+    },
+    {
+      "insider_name": "ANGELAKIS MICHAEL J",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "HIETALA KAISA",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "POWELL DINA H",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "DREYFUS MARIA S",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "KELLNER LAWRENCE W.",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "KARSNER ALEXANDER A",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "HOOLEY JOSEPH L.",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "BRALY ANGELA F",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "KANDARIAN STEVEN A",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "HARRIS JOHN D. II",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "UBBEN JEFFREY W",
+      "insider_position": "Director",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 2, 2025"
+    },
+    {
+      "insider_name": "CHAPMAN NEIL A",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 17, 2024"
+    },
+    {
+      "insider_name": "WILLIAMS JACK P JR",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 13, 2024"
+    },
+    {
+      "insider_name": "MCKEE KAREN LYNETTE",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Indirect",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 26, 2024"
+    },
+    {
+      "insider_name": "MCKEE KAREN T.",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Indirect",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 26, 2024"
+    },
+    {
+      "insider_name": "FOX LEONARD M.",
+      "insider_position": "Officer",
+      "transaction": "Stock Award(Grant) at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 26, 2024"
+    }
+  ],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 10,
+    "top_mutual_fund_holders": 10,
+    "insider_roster_count": 10,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 50
+  }
+}

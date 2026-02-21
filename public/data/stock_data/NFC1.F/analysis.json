@@ -1,0 +1,154 @@
+{
+  "symbol": "NFC1.F",
+  "scraped_at": "2026-01-30T22:43:36.808675",
+  "sections": {
+    "earnings_estimate": {
+      "no_of_analysts": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "avg_estimate": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "low_estimate": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "high_estimate": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "year_ago_eps": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      }
+    },
+    "revenue_estimate": {
+      "no_of_analysts": {
+        "Current Qtr. (Mar 2026)": 31,
+        "Next Qtr. (Jun 2026)": 29,
+        "Current Year (2026)": 43,
+        "Next Year (2027)": 41
+      },
+      "avg_estimate": {
+        "Current Qtr. (Mar 2026)": 12170000000,
+        "Next Qtr. (Jun 2026)": 12540000000,
+        "Current Year (2026)": 51110000000,
+        "Next Year (2027)": 57030000000
+      },
+      "low_estimate": {
+        "Current Qtr. (Mar 2026)": 12040000000,
+        "Next Qtr. (Jun 2026)": 12300000000,
+        "Current Year (2026)": 49120000000,
+        "Next Year (2027)": 54140000000
+      },
+      "high_estimate": {
+        "Current Qtr. (Mar 2026)": 12280000000,
+        "Next Qtr. (Jun 2026)": 12700000000,
+        "Current Year (2026)": 51710000000,
+        "Next Year (2027)": 59190000000
+      },
+      "year_ago_sales": {
+        "Current Qtr. (Mar 2026)": 10540000000,
+        "Next Qtr. (Jun 2026)": 11080000000,
+        "Current Year (2026)": 45180000000,
+        "Next Year (2027)": 51110000000
+      },
+      "sales_growth_year_est": {
+        "Current Qtr. (Mar 2026)": 15.44,
+        "Next Qtr. (Jun 2026)": 13.15,
+        "Current Year (2026)": 13.11,
+        "Next Year (2027)": 11.59
+      }
+    },
+    "earnings_history": {},
+    "eps_trend": {
+      "current_estimate": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "7_days_ago": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "30_days_ago": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "60_days_ago": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "90_days_ago": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      }
+    },
+    "eps_revisions": {
+      "up_last_7_days": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "up_last_30_days": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "down_last_7_days": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      },
+      "down_last_30_days": {
+        "Current Qtr. (Mar 2026)": null,
+        "Next Qtr. (Jun 2026)": null,
+        "Current Year (2026)": null,
+        "Next Year (2027)": null
+      }
+    },
+    "growth_estimates": {
+      "current_qtr": {
+        "company": null,
+        "sp500": 9.62
+      },
+      "next_qtr": {
+        "company": null,
+        "sp500": 10.18
+      },
+      "current_year": {
+        "company": null,
+        "sp500": 15.46
+      },
+      "next_year": {
+        "company": null,
+        "sp500": 15.16
+      }
+    },
+    "recommendation_trend": {}
+  }
+}

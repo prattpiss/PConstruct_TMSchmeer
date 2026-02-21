@@ -1,0 +1,614 @@
+{
+  "symbol": "BRYN.F",
+  "scraped_at": "2026-01-30T21:57:41.500415",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 0.39,
+      "display": "0.39%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 65.92,
+      "display": "65.92%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 66.18,
+      "display": "66.18%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 5571.0,
+      "display": "5,571",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "Vanguard Group Inc",
+      "shares": 157100000.0,
+      "shares_display": "157.1M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 11.44,
+      "percent_out_display": "11.44%",
+      "value": 63540389539.0,
+      "value_display": "63,540,389,539"
+    },
+    {
+      "holder": "Blackrock Inc.",
+      "shares": 114620000.0,
+      "shares_display": "114.62M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 8.35,
+      "percent_out_display": "8.35%",
+      "value": 46358627033.0,
+      "value_display": "46,358,627,033"
+    },
+    {
+      "holder": "State Street Corporation",
+      "shares": 72810000.0,
+      "shares_display": "72.81M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 5.3,
+      "percent_out_display": "5.30%",
+      "value": 29449208223.0,
+      "value_display": "29,449,208,223"
+    },
+    {
+      "holder": "Geode Capital Management, LLC",
+      "shares": 39960000.0,
+      "shares_display": "39.96M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.91,
+      "percent_out_display": "2.91%",
+      "value": 16162203479.0,
+      "value_display": "16,162,203,479"
+    },
+    {
+      "holder": "Morgan Stanley",
+      "shares": 26570000.0,
+      "shares_display": "26.57M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.94,
+      "percent_out_display": "1.94%",
+      "value": 10747258060.0,
+      "value_display": "10,747,258,060"
+    },
+    {
+      "holder": "JPMORGAN CHASE & CO",
+      "shares": 25170000.0,
+      "shares_display": "25.17M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.83,
+      "percent_out_display": "1.83%",
+      "value": 10178842800.0,
+      "value_display": "10,178,842,800"
+    },
+    {
+      "holder": "Gates Foundation Trust",
+      "shares": 21770000.0,
+      "shares_display": "21.77M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.59,
+      "percent_out_display": "1.59%",
+      "value": 8802945112.0,
+      "value_display": "8,802,945,112"
+    },
+    {
+      "holder": "Northern Trust Corporation",
+      "shares": 15840000.0,
+      "shares_display": "15.84M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.15,
+      "percent_out_display": "1.15%",
+      "value": 6407553514.0,
+      "value_display": "6,407,553,514"
+    },
+    {
+      "holder": "Bank Of New York Mellon Corporation",
+      "shares": 11120000.0,
+      "shares_display": "11.12M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.81,
+      "percent_out_display": "0.81%",
+      "value": 4496654608.0,
+      "value_display": "4,496,654,608"
+    },
+    {
+      "holder": "Charles Schwab Investment Management, Inc.",
+      "shares": 10970000.0,
+      "shares_display": "10.97M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.8,
+      "percent_out_display": "0.80%",
+      "value": 4435980635.0,
+      "value_display": "4,435,980,635"
+    }
+  ],
+  "top_mutual_fund_holders": [
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+      "shares": 56340000.0,
+      "shares_display": "56.34M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 4.1,
+      "percent_out_display": "4.10%",
+      "value": 22788364652.0,
+      "value_display": "22,788,364,652"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard 500 Index Fund",
+      "shares": 45240000.0,
+      "shares_display": "45.24M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.3,
+      "percent_out_display": "3.30%",
+      "value": 18298129474.0,
+      "value_display": "18,298,129,474"
+    },
+    {
+      "holder": "iShares Trust-iShares Core S&P 500 ETF",
+      "shares": 23840000.0,
+      "shares_display": "23.84M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.74,
+      "percent_out_display": "1.74%",
+      "value": 9642601133.0,
+      "value_display": "9,642,601,133"
+    },
+    {
+      "holder": "Fidelity Concord Street Trust-Fidelity 500 Index Fund",
+      "shares": 23160000.0,
+      "shares_display": "23.16M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 1.69,
+      "percent_out_display": "1.69%",
+      "value": 9366395344.0,
+      "value_display": "9,366,395,344"
+    },
+    {
+      "holder": "SPDR S&P 500 ETF TRUST",
+      "shares": 22340000.0,
+      "shares_display": "22.34M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.63,
+      "percent_out_display": "1.63%",
+      "value": 9033532175.0,
+      "value_display": "9,033,532,175"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Value Index Fund",
+      "shares": 13920000.0,
+      "shares_display": "13.92M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.01,
+      "percent_out_display": "1.01%",
+      "value": 5631222636.0,
+      "value_display": "5,631,222,636"
+    },
+    {
+      "holder": "SELECT SECTOR SPDR TRUST-State Street Financial Select Sector SPDR ETF",
+      "shares": 12420000.0,
+      "shares_display": "12.42M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.9,
+      "percent_out_display": "0.90%",
+      "value": 5024209497.0,
+      "value_display": "5,024,209,497"
+    },
+    {
+      "holder": "VANGUARD INSTITUTIONAL INDEX FUNDS-Vanguard Institutional Index Fund",
+      "shares": 10690000.0,
+      "shares_display": "10.69M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.78,
+      "percent_out_display": "0.78%",
+      "value": 4323539083.0,
+      "value_display": "4,323,539,083"
+    },
+    {
+      "holder": "iShares Trust-iShares Russell 1000 Value ETF",
+      "shares": 4300000.0,
+      "shares_display": "4.3M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.31,
+      "percent_out_display": "0.31%",
+      "value": 1737447687.0,
+      "value_display": "1,737,447,687"
+    },
+    {
+      "holder": "SCHWAB CAPITAL TRUST-Schwab S&P 500 Index Fund",
+      "shares": 4090000.0,
+      "shares_display": "4.09M",
+      "date_reported": "Oct 31, 2025",
+      "percent_out": 0.3,
+      "percent_out_display": "0.30%",
+      "value": 1653806615.0,
+      "value_display": "1,653,806,615"
+    }
+  ],
+  "insider_roster": [
+    {
+      "name": "BUFFETT WARREN E",
+      "position": "Chief Executive Officer",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Nov 10, 2025",
+      "shares_owned": 1114.0,
+      "shares_owned_display": "1,114"
+    },
+    {
+      "name": "GUYMAN CHARLOTTE M",
+      "position": "Director",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Nov 3, 2025",
+      "shares_owned": 3462.0,
+      "shares_owned_display": "3,462"
+    },
+    {
+      "name": "JAIN AJIT",
+      "position": "Officer and Director",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Oct 22, 2025",
+      "shares_owned": 107660.0,
+      "shares_owned_display": "107,660"
+    },
+    {
+      "name": "WITMER MERYL B",
+      "position": "Director",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Feb 24, 2025",
+      "shares_owned": 1000.0,
+      "shares_owned_display": "1,000"
+    }
+  ],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "sales": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "total_insider_shares_held": {
+      "shares": 5570.0,
+      "shares_display": "5.57k",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 10, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Nov 10, 2025"
+    },
+    {
+      "insider_name": "GUYMAN CHARLOTTE M",
+      "insider_position": "Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 3, 2025"
+    },
+    {
+      "insider_name": "GUYMAN CHARLOTTE M",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Nov 3, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Oct 22, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Sale at price 500.03 per share.",
+      "type": "Indirect",
+      "value": 7500450.0,
+      "value_display": "7,500,450",
+      "date": "Sep 26, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Sep 24, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Sale at price 464.73 per share.",
+      "type": "Indirect",
+      "value": 929452.0,
+      "value_display": "929,452",
+      "date": "Aug 8, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jul 14, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jun 30, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jun 27, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "May 14, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "May 13, 2025"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Apr 9, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Apr 2, 2025"
+    },
+    {
+      "insider_name": "GUYMAN CHARLOTTE M",
+      "insider_position": "Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Mar 19, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Mar 14, 2025"
+    },
+    {
+      "insider_name": "WITMER MERYL B",
+      "insider_position": "Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Feb 24, 2025"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jan 16, 2025"
+    },
+    {
+      "insider_name": "GUYMAN CHARLOTTE M",
+      "insider_position": "Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 24, 2024"
+    },
+    {
+      "insider_name": "GUYMAN CHARLOTTE M",
+      "insider_position": "Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 9, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Dec 4, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Dec 3, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 25, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Nov 25, 2024"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 20, 2024"
+    },
+    {
+      "insider_name": "GUYMAN CHARLOTTE M",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Nov 5, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Sep 12, 2024"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Sep 12, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jul 2, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Jun 28, 2024"
+    },
+    {
+      "insider_name": "BUFFETT WARREN E",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jun 28, 2024"
+    },
+    {
+      "insider_name": "JAIN AJIT",
+      "insider_position": "Officer and Director",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "May 15, 2024"
+    }
+  ],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 10,
+    "top_mutual_fund_holders": 10,
+    "insider_roster_count": 4,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 33
+  }
+}

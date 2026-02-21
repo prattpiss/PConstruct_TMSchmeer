@@ -1,0 +1,186 @@
+{
+  "symbols": [
+    "AAPL"
+  ],
+  "data": [
+    {
+      "symbol": "AAPL",
+      "scraped_at": "2026-01-28T05:08:08.498301",
+      "sections": {
+        "earnings_estimate": {
+          "no_of_analysts": {
+            "Current Qtr. (Dec 2025)": 32,
+            "Next Qtr. (Mar 2026)": 30,
+            "Current Year (2026)": 41,
+            "Next Year (2027)": 40
+          },
+          "avg_estimate": {
+            "Current Qtr. (Dec 2025)": 2.67,
+            "Next Qtr. (Mar 2026)": 1.85,
+            "Current Year (2026)": 8.26,
+            "Next Year (2027)": 9.13
+          },
+          "low_estimate": {
+            "Current Qtr. (Dec 2025)": 2.45,
+            "Next Qtr. (Mar 2026)": 1.72,
+            "Current Year (2026)": 7.91,
+            "Next Year (2027)": 8.32
+          },
+          "high_estimate": {
+            "Current Qtr. (Dec 2025)": 2.8,
+            "Next Qtr. (Mar 2026)": 2.15,
+            "Current Year (2026)": 9,
+            "Next Year (2027)": 10.1
+          },
+          "year_ago_eps": {
+            "Current Qtr. (Dec 2025)": 2.4,
+            "Next Qtr. (Mar 2026)": 1.65,
+            "Current Year (2026)": 7.46,
+            "Next Year (2027)": 8.26
+          }
+        },
+        "revenue_estimate": {
+          "no_of_analysts": {
+            "Current Qtr. (Dec 2025)": 31,
+            "Next Qtr. (Mar 2026)": 30,
+            "Current Year (2026)": 42,
+            "Next Year (2027)": 42
+          },
+          "avg_estimate": {
+            "Current Qtr. (Dec 2025)": 138520000000,
+            "Next Qtr. (Mar 2026)": 105060000000,
+            "Current Year (2026)": 453600000000,
+            "Next Year (2027)": 483880000000
+          },
+          "low_estimate": {
+            "Current Qtr. (Dec 2025)": 136660000000,
+            "Next Qtr. (Mar 2026)": 98910000000,
+            "Current Year (2026)": 441380000000,
+            "Next Year (2027)": 444290000000
+          },
+          "high_estimate": {
+            "Current Qtr. (Dec 2025)": 142460000000,
+            "Next Qtr. (Mar 2026)": 109160000000,
+            "Current Year (2026)": 475130000000,
+            "Next Year (2027)": 527450000000
+          },
+          "year_ago_sales": {
+            "Current Qtr. (Dec 2025)": 124300000000,
+            "Next Qtr. (Mar 2026)": 95360000000,
+            "Current Year (2026)": 416160000000,
+            "Next Year (2027)": 453600000000
+          },
+          "sales_growth_year_est": {
+            "Current Qtr. (Dec 2025)": 11.44,
+            "Next Qtr. (Mar 2026)": 10.18,
+            "Current Year (2026)": 9.0,
+            "Next Year (2027)": 6.68
+          }
+        },
+        "earnings_history": {
+          "eps_est": {
+            "12/31/2024": 2.34,
+            "3/31/2025": 1.62,
+            "6/30/2025": 1.43,
+            "9/30/2025": 1.77
+          },
+          "eps_actual": {
+            "12/31/2024": 2.4,
+            "3/31/2025": 1.65,
+            "6/30/2025": 1.57,
+            "9/30/2025": 1.85
+          },
+          "difference": {
+            "12/31/2024": 0.06,
+            "3/31/2025": 0.03,
+            "6/30/2025": 0.14,
+            "9/30/2025": 0.08
+          },
+          "surprise_percent": {
+            "12/31/2024": 2.52,
+            "3/31/2025": 1.69,
+            "6/30/2025": 10.12,
+            "9/30/2025": 4.52
+          }
+        },
+        "eps_trend": {
+          "current_estimate": {
+            "Current Qtr. (Dec 2025)": 2.67,
+            "Next Qtr. (Mar 2026)": 1.85,
+            "Current Year (2026)": 8.26,
+            "Next Year (2027)": 9.13
+          },
+          "7_days_ago": {
+            "Current Qtr. (Dec 2025)": 2.67,
+            "Next Qtr. (Mar 2026)": 1.84,
+            "Current Year (2026)": 8.26,
+            "Next Year (2027)": 9.13
+          },
+          "30_days_ago": {
+            "Current Qtr. (Dec 2025)": 2.67,
+            "Next Qtr. (Mar 2026)": 1.84,
+            "Current Year (2026)": 8.27,
+            "Next Year (2027)": 9.14
+          },
+          "60_days_ago": {
+            "Current Qtr. (Dec 2025)": 2.66,
+            "Next Qtr. (Mar 2026)": 1.84,
+            "Current Year (2026)": 8.25,
+            "Next Year (2027)": 9.1
+          },
+          "90_days_ago": {
+            "Current Qtr. (Dec 2025)": 2.52,
+            "Next Qtr. (Mar 2026)": 1.82,
+            "Current Year (2026)": 8.05,
+            "Next Year (2027)": 8.9
+          }
+        },
+        "eps_revisions": {
+          "up_last_7_days": {
+            "Current Qtr. (Dec 2025)": 3,
+            "Next Qtr. (Mar 2026)": 2,
+            "Current Year (2026)": 2,
+            "Next Year (2027)": 2
+          },
+          "up_last_30_days": {
+            "Current Qtr. (Dec 2025)": 5,
+            "Next Qtr. (Mar 2026)": 4,
+            "Current Year (2026)": 4,
+            "Next Year (2027)": 3
+          },
+          "down_last_7_days": {
+            "Current Qtr. (Dec 2025)": 1,
+            "Next Qtr. (Mar 2026)": 2,
+            "Current Year (2026)": 4,
+            "Next Year (2027)": 2
+          },
+          "down_last_30_days": {
+            "Current Qtr. (Dec 2025)": 1,
+            "Next Qtr. (Mar 2026)": 2,
+            "Current Year (2026)": 4,
+            "Next Year (2027)": 3
+          }
+        },
+        "growth_estimates": {
+          "current_qtr": {
+            "company": 11.36,
+            "sp500": 7.11
+          },
+          "next_qtr": {
+            "company": 12.07,
+            "sp500": 10.59
+          },
+          "current_year": {
+            "company": 10.82,
+            "sp500": 15.35
+          },
+          "next_year": {
+            "company": 10.62,
+            "sp500": 15.16
+          }
+        },
+        "recommendation_trend": {}
+      }
+    }
+  ]
+}

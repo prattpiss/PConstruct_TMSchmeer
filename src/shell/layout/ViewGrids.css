@@ -1,0 +1,102 @@
+/* ============================================================
+   VIEW GRID LAYOUTS
+   ============================================================
+   Each view has its own CSS Grid layout for its panels.
+   Panels stretch to fill — no free-floating elements.
+   ============================================================ */
+
+.view-grid {
+  display: grid;
+  gap: var(--space-xs);
+  height: 100%;
+  min-height: 0;
+}
+
+/* ── Data Explorer ─────────────────────────────────────── */
+.view-grid--data-explorer {
+  grid-template-areas:
+    'main    sidebar'
+    'bottom  sidebar';
+  grid-template-columns: 1fr 280px;
+  grid-template-rows: 1fr auto;
+}
+.view-grid--data-explorer .view-grid__main    { grid-area: main; }
+.view-grid--data-explorer .view-grid__sidebar { grid-area: sidebar; }
+.view-grid--data-explorer .view-grid__bottom  { grid-area: bottom; }
+
+/* ── Analysis Dashboard ────────────────────────────────── */
+.view-grid--analysis {
+  grid-template-areas:
+    'config  results'
+    'code    results';
+  grid-template-columns: 320px 1fr;
+  grid-template-rows: 1fr 200px;
+}
+.view-grid--analysis .view-grid__config  { grid-area: config; }
+.view-grid--analysis .view-grid__results { grid-area: results; }
+.view-grid--analysis .view-grid__code    { grid-area: code; }
+
+/* ── Portfolio Builder ─────────────────────────────────── */
+.view-grid--portfolio {
+  grid-template-areas:
+    'composition  optimization'
+    'constraints  risk';
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+.view-grid--portfolio .view-grid__composition  { grid-area: composition; }
+.view-grid--portfolio .view-grid__constraints  { grid-area: constraints; }
+.view-grid--portfolio .view-grid__optimization { grid-area: optimization; }
+.view-grid--portfolio .view-grid__risk         { grid-area: risk; }
+
+/* ── Reporting ─────────────────────────────────────────── */
+.view-grid--reporting {
+  grid-template-areas: 'builder preview';
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+}
+.view-grid--reporting .view-grid__builder { grid-area: builder; }
+.view-grid--reporting .view-grid__preview { grid-area: preview; }
+
+/* ── Financial Data ─────────────────────────────────────── */
+.view-grid--financial-data {
+  grid-template-areas: 'sources catalog preview';
+  grid-template-columns: 200px 280px 1fr;
+  grid-template-rows: 1fr;
+}
+.view-grid--financial-data .view-grid__sources { grid-area: sources; }
+.view-grid--financial-data .view-grid__catalog { grid-area: catalog; }
+.view-grid--financial-data .view-grid__preview { grid-area: preview; }
+
+/* AV Explorer spans catalog + preview columns */
+.view-grid--financial-data .av-explorer-fullspan {
+  grid-column: catalog / preview;
+  grid-column-end: -1;
+  grid-row: 1;
+}
+
+/* ── Data Scraper ──────────────────────────────────────── */
+.view-grid--data-scraper {
+  grid-template-areas:
+    'sources  output'
+    'config   output';
+  grid-template-columns: 340px 1fr;
+  grid-template-rows: 1fr auto;
+}
+.view-grid--data-scraper .view-grid__sources { grid-area: sources; }
+.view-grid--data-scraper .view-grid__config  { grid-area: config; }
+.view-grid--data-scraper .view-grid__output  { grid-area: output; }
+
+/* ── Settings ──────────────────────────────────────────── */
+.view-grid--settings {
+  grid-template-areas:
+    'appearance  data-display'
+    'workspace   shortcuts';
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  align-content: start;
+}
+.view-grid--settings .view-grid__appearance   { grid-area: appearance; }
+.view-grid--settings .view-grid__data-display { grid-area: data-display; }
+.view-grid--settings .view-grid__workspace    { grid-area: workspace; }
+.view-grid--settings .view-grid__shortcuts    { grid-area: shortcuts; }

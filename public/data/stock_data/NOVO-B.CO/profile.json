@@ -1,0 +1,137 @@
+{
+  "symbol": "NOVO-B.CO",
+  "scraped_at": "2026-01-30T20:54:52.122235",
+  "company_profile": {
+    "address": "Novo Alle 1 Bagsvaerd, 2880 Denmark",
+    "phone": "45 44 44 88 88",
+    "website": "https://www.novonordisk.com/",
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - General",
+    "full_time_employees": 78554.0,
+    "full_time_employees_display": "78,554"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Karsten Munk Knudsen",
+      "title": "Executive VP, CFO & Member of the Management Board",
+      "pay": 17200000.0,
+      "pay_display": "17.2M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1971
+    },
+    {
+      "name": "Mr. Maziar Mike Doustdar",
+      "title": "President, CEO & Member of the Management Board",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1970
+    },
+    {
+      "name": "Mr. Ludovic Helfgott",
+      "title": "Executive VP of Product & Portfolio Strategy and Member of Management Board",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1974
+    },
+    {
+      "name": "Dr. Martin Holst Lange",
+      "title": "EVP of R&D, Chief Scientific Officer and Member of the Management Board",
+      "pay": 12200000.0,
+      "pay_display": "12.2M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1970
+    },
+    {
+      "name": "Ms. Tania Sabroe",
+      "title": "EVP of People, Organisation and Corporate Affairs & Member of Management Board",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1977
+    },
+    {
+      "name": "Mr. David S. Moore",
+      "title": "Executive VP of US Operations & Member of Management Board",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1974
+    },
+    {
+      "name": "Mr. Emil Kongshoej Larsen",
+      "title": "EVP of International Operations & Member of Management Board",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1975
+    },
+    {
+      "name": "Jacob Martin Wiborg Rode",
+      "title": "Head of Investor Relations",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. John F. Kuckelman",
+      "title": "Group General Counsel",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Claus Eilersen",
+      "title": "Member of Senior Management Board & Senior VP",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    }
+  ],
+  "description": "Novo Nordisk A/S, together with its subsidiaries, engages in the research and development, manufacture, and distribution of pharmaceutical products in Europe, the Middle East, Africa, Mainland China, Hong Kong, Taiwan, North America, and internationally. It operates in two segments, Diabetes and Obesity Care, and Rare Disease. The Diabetes and Obesity care segment provides products for diabetes, obesity, cardiovascular, and other emerging therapy areas. The Rare Disease segment offers products in the areas of rare blood disorders, rare endocrine disorders, and hormone replacement therapy. The company also provides insulin pens, growth hormone pens, and injection needles. In addition, it offers smart solutions for diabetes treatment, such as smart insulin pens and Dose Check, an insulin dose guidance application. The company has a collaboration agreement with UNICEF to tackle childhood obesity; and with Valo Health, Inc. to discover and develop novel drug programmes for cardiometabolic space. Novo Nordisk A/S was founded in 1923 and is headquartered in Bagsvaerd, Denmark.",
+  "corporate_governance": {
+    "quality_score": 6,
+    "pillar_scores": {
+      "audit": 4,
+      "board": 8,
+      "shareholder_rights": 9,
+      "compensation": 1
+    }
+  },
+  "upcoming_events": [
+    {
+      "date": "February 4, 2026 at 5:00 PM GMT+1",
+      "title": "Novo Nordisk A/S Earnings Date",
+      "filing_link": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "August 15, 2025 at 2:00 AM GMT+2",
+      "title": "Ex-Dividend Date",
+      "filing_link": null
+    }
+  ],
+  "summary": {
+    "total_executives": 10,
+    "has_description": true,
+    "description_length": 1087,
+    "has_governance_scores": true,
+    "total_upcoming_events": 1,
+    "total_recent_events": 1
+  }
+}

@@ -1,0 +1,183 @@
+/* ============================================================
+   PANEL STYLES
+   ============================================================
+   Rules:
+   - Always has visible border/separation
+   - Always has header
+   - Min-height = header + 1 control + padding
+   - No vertical scroll in content (unless scrollable)
+   - Buttons only in header (secondary) or footer (primary CTA)
+   ============================================================ */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--panel-min-height);
+  min-width: var(--panel-min-width);
+  background: var(--color-bg-panel);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  transition: min-height var(--transition-normal);
+}
+
+/* ── Collapsed: only header visible ────────────────────── */
+.panel--collapsed {
+  min-height: var(--panel-header-height);
+  max-height: var(--panel-header-height);
+}
+.panel--collapsed .panel__header {
+  border-bottom: none;
+}
+
+/* ── Maximized: fills entire main content area ─────────── */
+.panel--maximized {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-overlay);
+  border-radius: 0;
+  min-height: unset;
+  min-width: unset;
+}
+
+/* ── Header ────────────────────────────────────────────── */
+
+.panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--panel-header-height);
+  min-height: var(--panel-header-height);
+  padding: 0 var(--panel-padding);
+  background: var(--color-bg-elevated);
+  border-bottom: var(--border-width) solid var(--color-border-subtle);
+  user-select: none;
+}
+
+.panel__title-group {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-xs);
+  overflow: hidden;
+}
+
+.panel__title {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.panel__subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.panel__header-actions {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.panel__header-btn {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+.panel__header-btn:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-text-primary);
+}
+
+/* ── Content ───────────────────────────────────────────── */
+
+.panel__content {
+  flex: 1;
+  padding: var(--panel-padding);
+  overflow: hidden;  /* DEFAULT: no scroll */
+}
+
+.panel__content--scrollable {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.panel__content--scrollable::-webkit-scrollbar {
+  width: 6px;
+}
+.panel__content--scrollable::-webkit-scrollbar-thumb {
+  background: var(--color-scrollbar-thumb);
+  border-radius: var(--border-radius-sm);
+}
+
+/* ── Empty & Loading States ────────────────────────────── */
+
+.panel__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: var(--space-lg);
+}
+
+.panel__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: var(--space-lg);
+}
+
+.panel__loading-bar {
+  width: 60%;
+  max-width: 200px;
+  height: 3px;
+  background: var(--color-border);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+}
+.panel__loading-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -40%;
+  width: 40%;
+  height: 100%;
+  background: var(--color-accent);
+  border-radius: 2px;
+  animation: panel-loading 1.2s ease-in-out infinite;
+}
+
+@keyframes panel-loading {
+  0%   { left: -40%; }
+  100% { left: 100%; }
+}
+
+/* ── Footer ────────────────────────────────────────────── */
+
+.panel__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-xs);
+  padding: var(--space-xxs) var(--panel-padding);
+  border-top: var(--border-width) solid var(--color-border-subtle);
+  background: var(--color-bg-elevated);
+  min-height: var(--control-height-md);
+}

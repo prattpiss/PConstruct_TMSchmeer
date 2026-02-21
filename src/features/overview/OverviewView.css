@@ -1,0 +1,181 @@
+/* ============================================================
+   OVERVIEW VIEW — TradingView Market Dashboard Layout
+   ============================================================ */
+
+/* ── Dashboard Scroll Container ──────────────────────────── */
+
+.overview-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 12px 16px 24px;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ── Section Containers ──────────────────────────────────── */
+
+.ov-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+  flex-shrink: 0;
+}
+
+.ov-section__title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-muted, #888);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+  padding: 0 4px;
+  flex-shrink: 0;
+}
+
+/* Full-width sections */
+.ov-section--full {
+  width: 100%;
+}
+
+/* 3-column top row */
+.ov-section--top3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+/* 2-column row layouts */
+.ov-section--row2,
+.ov-section--row3,
+.ov-section--row4,
+.ov-section--row6 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Row 3 has larger left (map) + smaller right (market overview) */
+.ov-section--row3 {
+  grid-template-columns: 3fr 2fr;
+}
+
+/* ── Cells ───────────────────────────────────────────────── */
+
+.ov-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* ── Widget Containers ───────────────────────────────────── */
+
+.ov-widget {
+  width: 100%;
+  position: relative;
+  border-radius: var(--radius-md, 6px);
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle, #333);
+  background: var(--color-bg-secondary, #1a1a1a);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+/* Top-row panels (Markets, Calendar, News) */
+.ov-widget--top-panel {
+  height: 550px;
+  min-height: 550px;
+}
+
+/* Summary strip - horizontal, compact height */
+.ov-widget--summary-strip {
+  height: 80px;
+  min-height: 80px;
+}
+
+/* Custom watchlist + movers - medium height */
+.ov-widget--summary-custom,
+.ov-widget--summary-movers {
+  height: 200px;
+  min-height: 180px;
+}
+
+/* Economic map - tall */
+.ov-widget--econ-map {
+  height: 520px;
+  min-height: 400px;
+}
+
+/* Market overview tabs - match map height */
+.ov-widget--market-overview {
+  height: 520px;
+  min-height: 400px;
+}
+
+/* Heatmaps in 2-col */
+.ov-widget--heatmap {
+  height: 500px;
+  min-height: 380px;
+}
+
+/* Full-width heatmap (ETF) */
+.ov-widget--heatmap-full {
+  height: 500px;
+  min-height: 380px;
+}
+
+/* Forex tables */
+.ov-widget--forex {
+  height: 460px;
+  min-height: 360px;
+}
+
+/* ── Embedded widget children fill parent ────────────────── */
+
+.ov-widget .tradingview-widget-container {
+  width: 100% !important;
+  height: calc(100% - 0px) !important;
+  position: relative;
+}
+
+.ov-widget .tradingview-widget-container__widget {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.ov-widget iframe {
+  width: 100% !important;
+  height: 100% !important;
+  border: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* ── Copyright links (TradingView branding) ──────────────── */
+
+.ov-widget .tradingview-widget-copyright {
+  display: none;
+}
+
+/* ── Responsive: stack on narrow viewports ───────────────── */
+
+@media (max-width: 1200px) {
+  .ov-section--top3 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .ov-section--top3,
+  .ov-section--row2,
+  .ov-section--row3,
+  .ov-section--row4,
+  .ov-section--row6 {
+    grid-template-columns: 1fr;
+  }
+}

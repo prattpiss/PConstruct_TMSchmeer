@@ -1,0 +1,131 @@
+{
+  "symbol": "TSFA.F",
+  "scraped_at": "2026-01-30T23:43:03.707275",
+  "company_profile": {
+    "address": "Hsinchu Science Park No. 8, Li-Hsin Road 6 Hsinchu City, 300096 Taiwan",
+    "phone": "886 3 563 6688",
+    "website": "https://www.tsmc.com/",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "full_time_employees": null,
+    "full_time_employees_display": null
+  },
+  "key_executives": [
+    {
+      "name": "Dr. C. C. Wei Ph.D.",
+      "title": "Chairman & CEO",
+      "pay": 17570000.0,
+      "pay_display": "17.57M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Jen-Chau Huang",
+      "title": "Senior VP of Finance & CFO",
+      "pay": 4000000.0,
+      "pay_display": "4M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Y. P. Chyn",
+      "title": "Executive VP of Operations & Co-COO",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Dr. Y. J. Mii",
+      "title": "Executive VP & Co-COO",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Dr. Horng-Dar Lin",
+      "title": "Vice President of Corporate Information Technology & Chief Information Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Jeff Su",
+      "title": "Director of Investor Relations",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Sylvia Fang",
+      "title": "Senior VP of Legal, General Counsel & Corporate Governance Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Pei-Hong Chen",
+      "title": "Vice President of the Human Resources",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Li Mei He Ho",
+      "title": "Senior Vice President of Corporate Strategy Development",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Dr. Wei-Jen Lo",
+      "title": "Senior Vice President of Corporate Strategy Development",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    }
+  ],
+  "description": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others. The company also involved in providing customer and engineering support services; manufacturing of masks; investment in technology start-up companies; research, designing, developing, manufacturing, packaging, testing, and sale of color filters; and investment activities. Its products are used in high performance computing, smartphones, Internet of things, automotive, and digital consumer electronics. The company was incorporated in 1987 and is headquartered in Hsinchu City, Taiwan.",
+  "corporate_governance": {
+    "quality_score": null,
+    "pillar_scores": null
+  },
+  "upcoming_events": [
+    {
+      "date": "March 17, 2026 at 1:00 AM GMT+1",
+      "title": "Ex-Dividend Date",
+      "filing_link": null
+    },
+    {
+      "date": "April 16, 2026 at 8:00 AM GMT+2",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Earnings Date",
+      "filing_link": null
+    }
+  ],
+  "recent_events": [],
+  "summary": {
+    "total_executives": 10,
+    "has_description": true,
+    "description_length": 986,
+    "has_governance_scores": false,
+    "total_upcoming_events": 2,
+    "total_recent_events": 0
+  }
+}

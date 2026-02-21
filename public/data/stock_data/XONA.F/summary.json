@@ -1,0 +1,97 @@
+{
+  "symbol": "XONA.F",
+  "timestamp": "2026-01-30T22:13:50.478340",
+  "url": "https://finance.yahoo.com/quote/XONA.F/",
+  "sections": {
+    "quote_statistics": {
+      "name": "Quote Statistics",
+      "field_count": 0,
+      "data": {}
+    },
+    "valuation_measures": {
+      "name": "Valuation Measures",
+      "field_count": 9,
+      "data": {
+        "market_cap": {
+          "label": "Market Cap",
+          "value": "494.76B"
+        },
+        "enterprise_value": {
+          "label": "Enterprise Value",
+          "value": "518.33B"
+        },
+        "trailing_p/e": {
+          "label": "Trailing P/E",
+          "value": "20.48"
+        },
+        "forward_p/e": {
+          "label": "Forward P/E",
+          "value": "19.53"
+        },
+        "peg_ratio_5yr_expected": {
+          "label": "PEG Ratio (5yr expected)",
+          "value": "3.36"
+        },
+        "price/sales_ttm": {
+          "label": "Price/Sales (ttm)",
+          "value": "1.89"
+        },
+        "price/book_mrq": {
+          "label": "Price/Book (mrq)",
+          "value": "2.28"
+        },
+        "enterprise_value/revenue": {
+          "label": "Enterprise Value/Revenue",
+          "value": "1.91"
+        },
+        "enterprise_value/ebitda": {
+          "label": "Enterprise Value/EBITDA",
+          "value": "9.04"
+        }
+      }
+    },
+    "financial_highlights": {
+      "name": "Financial Highlights",
+      "field_count": 9,
+      "data": {
+        "profit_margin": {
+          "label": "Profit Margin",
+          "value": "9.18%"
+        },
+        "return_on_assets_ttm": {
+          "label": "Return on Assets (ttm)",
+          "value": "5.11%"
+        },
+        "return_on_equity_ttm": {
+          "label": "Return on Equity (ttm)",
+          "value": "11.42%"
+        },
+        "revenue_ttm": {
+          "label": "Revenue (ttm)",
+          "value": "326.24B"
+        },
+        "net_income_avi_to_common_ttm": {
+          "label": "Net Income Avi to Common (ttm)",
+          "value": "29.95B"
+        },
+        "diluted_eps_ttm": {
+          "label": "Diluted EPS (ttm)",
+          "value": "5.74"
+        },
+        "total_cash_mrq": {
+          "label": "Total Cash (mrq)",
+          "value": "13.81B"
+        },
+        "total_debt/equity_mrq": {
+          "label": "Total Debt/Equity (mrq)",
+          "value": "15.67%"
+        },
+        "levered_free_cash_flow_ttm": {
+          "label": "Levered Free Cash Flow (ttm)",
+          "value": "17.29B"
+        }
+      }
+    }
+  },
+  "errors": []
+}

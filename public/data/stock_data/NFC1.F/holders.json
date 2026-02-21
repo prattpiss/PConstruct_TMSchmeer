@@ -1,0 +1,81 @@
+{
+  "symbol": "NFC1.F",
+  "scraped_at": "2026-01-30T22:44:33.892858",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": null,
+      "display": "--",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": null,
+      "display": "--",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": null,
+      "display": "--",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": null,
+      "display": "--",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [],
+  "top_mutual_fund_holders": [],
+  "insider_roster": [],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "sales": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 0.0,
+      "shares_display": "0",
+      "transactions": 0.0,
+      "transactions_display": "0"
+    },
+    "total_insider_shares_held": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "--",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 0,
+    "top_mutual_fund_holders": 0,
+    "insider_roster_count": 0,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 0
+  }
+}

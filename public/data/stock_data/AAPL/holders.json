@@ -1,0 +1,815 @@
+{
+  "symbol": "AAPL",
+  "scraped_at": "2026-01-28T05:05:53.700959",
+  "major_holders": {
+    "shares_held_by_all_insider": {
+      "value": 1.7,
+      "display": "1.70%",
+      "label": "% of Shares Held by All Insider"
+    },
+    "shares_held_by_institutions": {
+      "value": 64.82,
+      "display": "64.82%",
+      "label": "% of Shares Held by Institutions"
+    },
+    "float_held_by_institutions": {
+      "value": 65.94,
+      "display": "65.94%",
+      "label": "% of Float Held by Institutions"
+    },
+    "number_of_institutions_holding_shares": {
+      "value": 7105.0,
+      "display": "7,105",
+      "label": "Number of Institutions Holding Shares"
+    }
+  },
+  "top_institutional_holders": [
+    {
+      "holder": "Vanguard Group Inc",
+      "shares": 1400000000.0,
+      "shares_display": "1.4B",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 9.52,
+      "percent_out_display": "9.52%",
+      "value": 361430037755.0,
+      "value_display": "361,430,037,755"
+    },
+    {
+      "holder": "Blackrock Inc.",
+      "shares": 1150000000.0,
+      "shares_display": "1.15B",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 7.8,
+      "percent_out_display": "7.80%",
+      "value": 296063223811.0,
+      "value_display": "296,063,223,811"
+    },
+    {
+      "holder": "State Street Corporation",
+      "shares": 597500000.0,
+      "shares_display": "597.5M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 4.07,
+      "percent_out_display": "4.07%",
+      "value": 154316605890.0,
+      "value_display": "154,316,605,890"
+    },
+    {
+      "holder": "JPMORGAN CHASE & CO",
+      "shares": 473310000.0,
+      "shares_display": "473.31M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.22,
+      "percent_out_display": "3.22%",
+      "value": 122242042782.0,
+      "value_display": "122,242,042,782"
+    },
+    {
+      "holder": "Geode Capital Management, LLC",
+      "shares": 356170000.0,
+      "shares_display": "356.17M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.42,
+      "percent_out_display": "2.42%",
+      "value": 91987095830.0,
+      "value_display": "91,987,095,830"
+    },
+    {
+      "holder": "FMR, LLC",
+      "shares": 303250000.0,
+      "shares_display": "303.25M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.06,
+      "percent_out_display": "2.06%",
+      "value": 78321428168.0,
+      "value_display": "78,321,428,168"
+    },
+    {
+      "holder": "Berkshire Hathaway, Inc",
+      "shares": 238210000.0,
+      "shares_display": "238.21M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.62,
+      "percent_out_display": "1.62%",
+      "value": 61523207941.0,
+      "value_display": "61,523,207,941"
+    },
+    {
+      "holder": "Morgan Stanley",
+      "shares": 229100000.0,
+      "shares_display": "229.1M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.56,
+      "percent_out_display": "1.56%",
+      "value": 59170528468.0,
+      "value_display": "59,170,528,468"
+    },
+    {
+      "holder": "Price (T.Rowe) Associates Inc",
+      "shares": 212760000.0,
+      "shares_display": "212.76M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 1.45,
+      "percent_out_display": "1.45%",
+      "value": 54948245200.0,
+      "value_display": "54,948,245,200"
+    },
+    {
+      "holder": "NORGES BANK",
+      "shares": 189800000.0,
+      "shares_display": "189.8M",
+      "date_reported": "Jun 30, 2025",
+      "percent_out": 1.29,
+      "percent_out_display": "1.29%",
+      "value": 49020888776.0,
+      "value_display": "49,020,888,776"
+    }
+  ],
+  "top_mutual_fund_holders": [
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+      "shares": 467140000.0,
+      "shares_display": "467.14M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 3.18,
+      "percent_out_display": "3.18%",
+      "value": 120647137788.0,
+      "value_display": "120,647,137,788"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard 500 Index Fund",
+      "shares": 366150000.0,
+      "shares_display": "366.15M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 2.49,
+      "percent_out_display": "2.49%",
+      "value": 94564502735.0,
+      "value_display": "94,564,502,735"
+    },
+    {
+      "holder": "iShares Trust-iShares Core S&P 500 ETF",
+      "shares": 192110000.0,
+      "shares_display": "192.11M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.31,
+      "percent_out_display": "1.31%",
+      "value": 49617442862.0,
+      "value_display": "49,617,442,862"
+    },
+    {
+      "holder": "Fidelity Concord Street Trust-Fidelity 500 Index Fund",
+      "shares": 187420000.0,
+      "shares_display": "187.42M",
+      "date_reported": "Nov 30, 2025",
+      "percent_out": 1.28,
+      "percent_out_display": "1.28%",
+      "value": 48405025391.0,
+      "value_display": "48,405,025,391"
+    },
+    {
+      "holder": "SPDR S&P 500 ETF TRUST",
+      "shares": 179980000.0,
+      "shares_display": "179.98M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 1.22,
+      "percent_out_display": "1.22%",
+      "value": 46483069495.0,
+      "value_display": "46,483,069,495"
+    },
+    {
+      "holder": "VANGUARD INDEX FUNDS-Vanguard Growth Index Fund",
+      "shares": 140900000.0,
+      "shares_display": "140.9M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.96,
+      "percent_out_display": "0.96%",
+      "value": 36391441374.0,
+      "value_display": "36,391,441,374"
+    },
+    {
+      "holder": "Invesco QQQ Trust, Series 1",
+      "shares": 120090000.0,
+      "shares_display": "120.09M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.82,
+      "percent_out_display": "0.82%",
+      "value": 31016865114.0,
+      "value_display": "31,016,865,114"
+    },
+    {
+      "holder": "VANGUARD INSTITUTIONAL INDEX FUNDS-Vanguard Institutional Index Fund",
+      "shares": 86510000.0,
+      "shares_display": "86.51M",
+      "date_reported": "Sep 30, 2025",
+      "percent_out": 0.59,
+      "percent_out_display": "0.59%",
+      "value": 22343229627.0,
+      "value_display": "22,343,229,627"
+    },
+    {
+      "holder": "VANGUARD WORLD FUND-Vanguard Information Technology Index Fund",
+      "shares": 66160000.0,
+      "shares_display": "66.16M",
+      "date_reported": "Aug 31, 2025",
+      "percent_out": 0.45,
+      "percent_out_display": "0.45%",
+      "value": 17088107111.0,
+      "value_display": "17,088,107,111"
+    },
+    {
+      "holder": "iShares Trust-iShares Russell 1000 Growth ETF",
+      "shares": 51530000.0,
+      "shares_display": "51.53M",
+      "date_reported": "Dec 31, 2025",
+      "percent_out": 0.35,
+      "percent_out_display": "0.35%",
+      "value": 13309251978.0,
+      "value_display": "13,309,251,978"
+    }
+  ],
+  "insider_roster": [
+    {
+      "name": "ADAMS KATHERINE L",
+      "position": "General Counsel",
+      "most_recent_transaction": "Stock Gift",
+      "date": "Nov 12, 2025",
+      "shares_owned": 175408.0,
+      "shares_owned_display": "175,408"
+    },
+    {
+      "name": "COOK TIMOTHY D",
+      "position": "Chief Executive Officer",
+      "most_recent_transaction": "Sale",
+      "date": "Oct 2, 2025",
+      "shares_owned": 3280300.0,
+      "shares_owned_display": "3,280,300"
+    },
+    {
+      "name": "JUNG ANDREA",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Jan 31, 2025",
+      "shares_owned": 76005.0,
+      "shares_owned_display": "76,005"
+    },
+    {
+      "name": "KHAN SABIH",
+      "position": "Chief Operating Officer",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Oct 1, 2025",
+      "shares_owned": 1074400.0,
+      "shares_owned_display": "1,074,400"
+    },
+    {
+      "name": "KONDO CHRISTOPHER",
+      "position": "Officer",
+      "most_recent_transaction": "Sale",
+      "date": "Nov 7, 2025",
+      "shares_owned": 15098.0,
+      "shares_owned_display": "15,098"
+    },
+    {
+      "name": "LEVINSON ARTHUR D",
+      "position": "Director",
+      "most_recent_transaction": "Sale",
+      "date": "Aug 28, 2025",
+      "shares_owned": 4125580.0,
+      "shares_owned_display": "4,125,580"
+    },
+    {
+      "name": "O'BRIEN DEIRDRE",
+      "position": "Officer",
+      "most_recent_transaction": "Sale",
+      "date": "Oct 2, 2025",
+      "shares_owned": 136687.0,
+      "shares_owned_display": "136,687"
+    },
+    {
+      "name": "PAREKH KEVAN",
+      "position": "Chief Financial Officer",
+      "most_recent_transaction": "Sale",
+      "date": "Oct 16, 2025",
+      "shares_owned": 8765.0,
+      "shares_owned_display": "8,765"
+    },
+    {
+      "name": "WAGNER SUSAN L",
+      "position": "Director",
+      "most_recent_transaction": "Conversion of Exercise of derivative security",
+      "date": "Jan 31, 2025",
+      "shares_owned": 68533.0,
+      "shares_owned_display": "68,533"
+    },
+    {
+      "name": "WILLIAMS JEFFREY E",
+      "position": "Chief Operating Officer",
+      "most_recent_transaction": "Sale",
+      "date": "Apr 2, 2025",
+      "shares_owned": 390059.0,
+      "shares_owned_display": "390,059"
+    }
+  ],
+  "insider_purchases_6m": {
+    "purchases": {
+      "shares": 582428.0,
+      "shares_display": "582,428",
+      "transactions": 8.0,
+      "transactions_display": "8"
+    },
+    "sales": {
+      "shares": 352873.0,
+      "shares_display": "352,873",
+      "transactions": 7.0,
+      "transactions_display": "7"
+    },
+    "net_shares_purchased_sold": {
+      "shares": 229555.0,
+      "shares_display": "229,555",
+      "transactions": 15.0,
+      "transactions_display": "15"
+    },
+    "total_insider_shares_held": {
+      "shares": 251490000.0,
+      "shares_display": "251.49M",
+      "transactions": null,
+      "transactions_display": "--"
+    },
+    "%_net_shares_purchased_sold": {
+      "shares": null,
+      "shares_display": "0.10%",
+      "transactions": null,
+      "transactions_display": "--"
+    }
+  },
+  "institutional_purchases": {
+    "net_shares_purchased_sold": {
+      "value": null,
+      "display": "--"
+    },
+    "%_change_in_institutional_shares_held": {
+      "value": null,
+      "display": "--"
+    }
+  },
+  "insider_transactions": [
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 12, 2025"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 271.23 per share.",
+      "type": "Direct",
+      "value": 1017655.0,
+      "value_display": "1,017,655",
+      "date": "Nov 7, 2025"
+    },
+    {
+      "insider_name": "PAREKH KEVAN",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Sale at price 245.89 - 248.73 per share.",
+      "type": "Direct",
+      "value": 1038787.0,
+      "value_display": "1,038,787",
+      "date": "Oct 16, 2025"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 15, 2025"
+    },
+    {
+      "insider_name": "PAREKH KEVAN",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 15, 2025"
+    },
+    {
+      "insider_name": "O'BRIEN DEIRDRE",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 257.36 - 258.08 per share.",
+      "type": "Direct",
+      "value": 11071078.0,
+      "value_display": "11,071,078",
+      "date": "Oct 2, 2025"
+    },
+    {
+      "insider_name": "COOK TIMOTHY D",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Sale at price 254.83 - 257.57 per share.",
+      "type": "Direct",
+      "value": 33375723.0,
+      "value_display": "33,375,723",
+      "date": "Oct 2, 2025"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 254.83 - 257.54 per share.",
+      "type": "Direct",
+      "value": 12101154.0,
+      "value_display": "12,101,154",
+      "date": "Oct 2, 2025"
+    },
+    {
+      "insider_name": "COOK TIMOTHY D",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2025"
+    },
+    {
+      "insider_name": "O'BRIEN DEIRDRE",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2025"
+    },
+    {
+      "insider_name": "KHAN SABIH",
+      "insider_position": "Chief Operating Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2025"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2025"
+    },
+    {
+      "insider_name": "LEVINSON ARTHUR D",
+      "insider_position": "Director",
+      "transaction": "Sale at price 232.07 per share.",
+      "type": "Direct",
+      "value": 20886300.0,
+      "value_display": "20,886,300",
+      "date": "Aug 28, 2025"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Aug 25, 2025"
+    },
+    {
+      "insider_name": "O'BRIEN DEIRDRE",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 223.20 per share.",
+      "type": "Direct",
+      "value": 7772047.0,
+      "value_display": "7,772,047",
+      "date": "Aug 8, 2025"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 208.19 per share.",
+      "type": "Direct",
+      "value": 933955.0,
+      "value_display": "933,955",
+      "date": "May 12, 2025"
+    },
+    {
+      "insider_name": "PAREKH KEVAN",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Sale at price 206.00 per share.",
+      "type": "Direct",
+      "value": 941420.0,
+      "value_display": "941,420",
+      "date": "Apr 23, 2025"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Apr 15, 2025"
+    },
+    {
+      "insider_name": "PAREKH KEVAN",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Apr 15, 2025"
+    },
+    {
+      "insider_name": "COOK TIMOTHY D",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Sale at price 221.77 - 224.76 per share.",
+      "type": "Direct",
+      "value": 24184658.0,
+      "value_display": "24,184,658",
+      "date": "Apr 2, 2025"
+    },
+    {
+      "insider_name": "WILLIAMS JEFFREY E",
+      "insider_position": "Chief Operating Officer",
+      "transaction": "Sale at price 223.48 - 225.03 per share.",
+      "type": "Direct",
+      "value": 7950691.0,
+      "value_display": "7,950,691",
+      "date": "Apr 2, 2025"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 221.68 - 224.62 per share.",
+      "type": "Direct",
+      "value": 8683252.0,
+      "value_display": "8,683,252",
+      "date": "Apr 2, 2025"
+    },
+    {
+      "insider_name": "COOK TIMOTHY D",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Apr 1, 2025"
+    },
+    {
+      "insider_name": "O'BRIEN DEIRDRE",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Apr 1, 2025"
+    },
+    {
+      "insider_name": "WILLIAMS JEFFREY E",
+      "insider_position": "Chief Operating Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Apr 1, 2025"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Apr 1, 2025"
+    },
+    {
+      "insider_name": "LEVINSON ARTHUR D",
+      "insider_position": "Director",
+      "transaction": "Sale at price 226.35 per share.",
+      "type": "Direct",
+      "value": 343147.0,
+      "value_display": "343,147",
+      "date": "Feb 3, 2025"
+    },
+    {
+      "insider_name": "LEVINSON ARTHUR D",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "JUNG ANDREA",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "WAGNER SUSAN L",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "SUGAR RONALD D",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "AUSTIN WANDA M",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "GORSKY ALEX",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "LOZANO MONICA C.",
+      "insider_position": "Director",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Jan 31, 2025"
+    },
+    {
+      "insider_name": "WILLIAMS JEFFREY E",
+      "insider_position": "Chief Operating Officer",
+      "transaction": "Sale at price 248.61 - 251.10 per share.",
+      "type": "Indirect",
+      "value": 24997395.0,
+      "value_display": "24,997,395",
+      "date": "Dec 16, 2024"
+    },
+    {
+      "insider_name": "LEVINSON ARTHUR D",
+      "insider_position": "Director",
+      "transaction": "Sale at price 224.68 - 229.28 per share.",
+      "type": "Direct",
+      "value": 45464500.0,
+      "value_display": "45,464,500",
+      "date": "Nov 19, 2024"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 228.87 per share.",
+      "type": "Direct",
+      "value": 945233.0,
+      "value_display": "945,233",
+      "date": "Nov 18, 2024"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "Stock Gift at price 0.00 per share.",
+      "type": "Direct",
+      "value": 0.0,
+      "value_display": "0",
+      "date": "Nov 5, 2024"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 15, 2024"
+    },
+    {
+      "insider_name": "MAESTRI LUCA",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "Sale at price 226.52 per share.",
+      "type": "Direct",
+      "value": 13433769.0,
+      "value_display": "13,433,769",
+      "date": "Oct 4, 2024"
+    },
+    {
+      "insider_name": "O'BRIEN DEIRDRE",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 226.72 - 227.13 per share.",
+      "type": "Direct",
+      "value": 13843382.0,
+      "value_display": "13,843,382",
+      "date": "Oct 2, 2024"
+    },
+    {
+      "insider_name": "COOK TIMOTHY D",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "Sale at price 223.75 - 226.57 per share.",
+      "type": "Direct",
+      "value": 50276355.0,
+      "value_display": "50,276,355",
+      "date": "Oct 2, 2024"
+    },
+    {
+      "insider_name": "WILLIAMS JEFFREY E",
+      "insider_position": "Chief Operating Officer",
+      "transaction": "Sale at price 226.80 - 227.22 per share.",
+      "type": "Direct",
+      "value": 13550148.0,
+      "value_display": "13,550,148",
+      "date": "Oct 2, 2024"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "Sale at price 223.79 - 227.24 per share.",
+      "type": "Direct",
+      "value": 13802297.0,
+      "value_display": "13,802,297",
+      "date": "Oct 2, 2024"
+    },
+    {
+      "insider_name": "COOK TIMOTHY D",
+      "insider_position": "Chief Executive Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2024"
+    },
+    {
+      "insider_name": "MAESTRI LUCA",
+      "insider_position": "Chief Financial Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2024"
+    },
+    {
+      "insider_name": "O'BRIEN DEIRDRE",
+      "insider_position": "Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2024"
+    },
+    {
+      "insider_name": "WILLIAMS JEFFREY E",
+      "insider_position": "Chief Operating Officer",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2024"
+    },
+    {
+      "insider_name": "ADAMS KATHERINE L",
+      "insider_position": "General Counsel",
+      "transaction": "--",
+      "type": "Direct",
+      "value": null,
+      "value_display": "--",
+      "date": "Oct 1, 2024"
+    },
+    {
+      "insider_name": "KONDO CHRISTOPHER",
+      "insider_position": "Officer",
+      "transaction": "Sale at price 225.00 per share.",
+      "type": "Direct",
+      "value": 1958850.0,
+      "value_display": "1,958,850",
+      "date": "Aug 15, 2024"
+    }
+  ],
+  "summary": {
+    "major_holders_metrics": 4,
+    "top_institutional_holders": 10,
+    "top_mutual_fund_holders": 10,
+    "insider_roster_count": 10,
+    "insider_purchases_metrics": 5,
+    "institutional_purchases_metrics": 2,
+    "insider_transactions_count": 50
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "symbol": "AAPL",
+  "scraped_at": "2026-01-28T05:05:33.118601",
+  "company_profile": {
+    "address": "One Apple Park Way Cupertino, CA 95014 United States",
+    "phone": "(408) 996-1010",
+    "website": "https://www.apple.com/",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "full_time_employees": 166000.0,
+    "full_time_employees_display": "166,000"
+  },
+  "key_executives": [
+    {
+      "name": "Mr. Timothy D. Cook",
+      "title": "CEO & Director",
+      "pay": 16760000.000000002,
+      "pay_display": "16.76M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1961
+    },
+    {
+      "name": "Mr. Kevan Parekh",
+      "title": "Senior VP & CFO",
+      "pay": 4030000.0000000005,
+      "pay_display": "4.03M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1972
+    },
+    {
+      "name": "Mr. Sabih Khan",
+      "title": "Senior VP & Chief Operating Officer",
+      "pay": 5020000.0,
+      "pay_display": "5.02M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1967
+    },
+    {
+      "name": "Ms. Katherine L. Adams",
+      "title": "Senior VP, General Counsel & Secretary",
+      "pay": 5020000.0,
+      "pay_display": "5.02M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1964
+    },
+    {
+      "name": "Ms. Deirdre O'Brien",
+      "title": "Senior Vice President of Retail & People",
+      "pay": 5040000.0,
+      "pay_display": "5.04M",
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1967
+    },
+    {
+      "name": "Mr. Ben Borders",
+      "title": "Principal Accounting Officer",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1981
+    },
+    {
+      "name": "Suhasini Chandramouli",
+      "title": "Director of Investor Relations",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Ms. Kristin Huguet Quayle",
+      "title": "Vice President of Worldwide Communications",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Greg Joswiak",
+      "title": "Senior Vice President of Worldwide Marketing",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": null
+    },
+    {
+      "name": "Mr. Adrian Perica",
+      "title": "Vice President of Corporate Development",
+      "pay": null,
+      "pay_display": null,
+      "exercised": null,
+      "exercised_display": null,
+      "year_born": 1974
+    }
+  ],
+  "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories comprising AirPods, Apple Vision Pro, Apple TV, Apple Watch, Beats products, and HomePod, as well as Apple branded and third-party accessories. It also provides AppleCare support and cloud services; and operates various platforms, including the App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts, as well as advertising services include third-party licensing arrangements and its own advertising platforms. In addition, the company offers various subscription-based services, such as Apple Arcade, a game subscription service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience with on-demand radio stations; Apple News+, a subscription news and magazine service; Apple TV, which offers exclusive original content and live sports; Apple Card, a co-branded credit card; and Apple Pay, a cashless payment service, as well as licenses its intellectual property. The company serves consumers, and small and mid-sized businesses; and the education, enterprise, and government markets. It distributes third-party applications for its products through the App Store. The company also sells its products through its retail and online stores, and direct sales force; and third-party cellular network carriers and resellers. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.",
+  "corporate_governance": {
+    "quality_score": 1,
+    "pillar_scores": {
+      "audit": 7,
+      "board": 1,
+      "shareholder_rights": 1,
+      "compensation": 3
+    }
+  },
+  "upcoming_events": [
+    {
+      "date": "January 29, 2026 at 10:00 PM GMT+1",
+      "title": "Apple Inc. Earnings Date",
+      "filing_link": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "January 8, 2026 at 1:00 AM GMT+1",
+      "title": "DEF 14A: Proxy Statements",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0001308179-26-000008_320193"
+    },
+    {
+      "date": "January 2, 2026 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0001140361-26-000199_320193"
+    },
+    {
+      "date": "December 5, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0001140361-25-044561_320193"
+    },
+    {
+      "date": "November 13, 2025 at 1:00 AM GMT+1",
+      "title": "Dividend Date",
+      "filing_link": null
+    },
+    {
+      "date": "November 10, 2025 at 1:00 AM GMT+1",
+      "title": "Ex-Dividend Date",
+      "filing_link": null
+    },
+    {
+      "date": "October 31, 2025 at 1:00 AM GMT+1",
+      "title": "10-K: Periodic Financial Reports",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0000320193-25-000079_320193"
+    },
+    {
+      "date": "October 30, 2025 at 1:00 AM GMT+1",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0000320193-25-000077_320193"
+    },
+    {
+      "date": "September 26, 2025 at 2:00 AM GMT+2",
+      "title": "S-8: Offering Registrations",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0001140361-25-036310_320193"
+    },
+    {
+      "date": "August 1, 2025 at 2:00 AM GMT+2",
+      "title": "10-Q: Periodic Financial Reports",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0000320193-25-000073_320193"
+    },
+    {
+      "date": "July 31, 2025 at 2:00 AM GMT+2",
+      "title": "8-K: Corporate Changes & Voting Matters",
+      "filing_link": "https://finance.yahoo.com/sec-filing/AAPL/0000320193-25-000071_320193"
+    }
+  ],
+  "summary": {
+    "total_executives": 10,
+    "has_description": true,
+    "description_length": 1834,
+    "has_governance_scores": true,
+    "total_upcoming_events": 1,
+    "total_recent_events": 10
+  }
+}
